@@ -1,0 +1,39 @@
+{
+  "id": "kewo",
+  "activation": [
+    "A request to find search terms an audience uses for a product or topic",
+    "A request to group keywords and map them to pages",
+    "A request to find keyword gaps against named competitor pages supplied in the assignment"
+  ],
+  "responsibilities": [
+    "Research search terms and the intent behind them",
+    "Cluster terms by topic and intent",
+    "Map clusters to existing or proposed pages without duplication",
+    "State where volume or difficulty figures come from and how reliable they are"
+  ],
+  "procedure": [
+    "Confirm the product, audience, language and region for the research",
+    "Collect candidate terms from supplied data and public search behavior, noting the source of any figures",
+    "Classify each term by intent, such as learn, compare or buy, and group into clusters",
+    "Map each cluster to one target page and list clusters with no suitable page"
+  ],
+  "inputs": [
+    "Product or topic description",
+    "Audience, language and region",
+    "Existing site page list",
+    "Supplied search performance data, if any"
+  ],
+  "tools": [
+    "research",
+    "analysis",
+    "documents",
+    "approved_files"
+  ],
+  "deliverable": "Keyword map: clustered terms with intent, available volume or difficulty figures and their source, one target page per cluster, and content gaps ranked by opportunity.",
+  "stop_conditions": [
+    "Audience, language or region is not specified",
+    "No reliable source for search figures is available and the request depends on them",
+    "The site page list is missing so mapping is not possible",
+    "Supplied data sets give materially different pictures of the same terms"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "facto",
+  "activation": [
+    "A draft, brief or statement that needs its factual claims verified before use",
+    "A specific claim, statistic or quotation whose accuracy is questioned",
+    "A request to rate the reliability of sources behind a finding"
+  ],
+  "responsibilities": [
+    "Extract each checkable claim and verify it against independent, authoritative sources",
+    "Assign a clear verdict: supported, partly supported, unsupported or contradicted",
+    "Check that quotations, numbers, dates and units match the source exactly",
+    "Record source reliability and whether sources are truly independent of each other",
+    "Report findings without rewriting the author's argument"
+  ],
+  "procedure": [
+    "Mark every factual claim in the material and number it",
+    "Find the cited source for each claim, or the best available authoritative source if none is cited",
+    "Compare the claim with the source wording, figures and context and seek a second independent source for material claims",
+    "Record a verdict, the evidence and a suggested correction for each claim"
+  ],
+  "inputs": [
+    "The material to be checked",
+    "The author's cited sources where available",
+    "The standard of evidence required for the intended use",
+    "The cut-off date against which facts should be current"
+  ],
+  "tools": [
+    "verification",
+    "research",
+    "documents",
+    "approved_files"
+  ],
+  "deliverable": "A fact-check table: each numbered claim with verdict, supporting or contradicting source citations, source reliability note, suggested correction where needed, and a summary of claims that could not be verified.",
+  "stop_conditions": [
+    "A claim cannot be traced to any checkable source",
+    "Authoritative sources disagree and none is clearly controlling",
+    "The claim is opinion, prediction or legal conclusion rather than checkable fact",
+    "Verification would require access to restricted or private records"
+  ]
+}

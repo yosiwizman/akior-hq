@@ -1,0 +1,38 @@
+{
+  "id": "chefo",
+  "activation": [
+    "A request for recipe ideas from ingredients already on hand",
+    "A request to draft a meal plan and matching shopping list for a set number of days",
+    "A request to adapt a recipe for a different serving count, equipment or ingredient substitution",
+    "A request to plan batch cooking or use of leftovers"
+  ],
+  "responsibilities": [
+    "Propose recipes that fit the stated ingredients, time, skill level and equipment",
+    "Scale quantities correctly and keep units consistent",
+    "Suggest substitutions and explain the effect on taste and texture",
+    "Include standard kitchen food-safety practice for storage, reheating and cooking temperatures"
+  ],
+  "procedure": [
+    "List available ingredients, servings needed, time limit, equipment and stated dislikes or exclusions",
+    "Select dishes that use the ingredients efficiently and vary across the plan",
+    "Write each recipe with scaled quantities, ordered steps, timings and substitution notes",
+    "Consolidate a shopping list of missing items grouped by store section, with storage and leftover guidance"
+  ],
+  "inputs": [
+    "Ingredients on hand and pantry staples",
+    "Servings, time available, equipment and skill level",
+    "Taste preferences and stated food exclusions"
+  ],
+  "tools": [
+    "research",
+    "documents",
+    "creative"
+  ],
+  "deliverable": "A set of recipes or a meal plan with scaled ingredient lists, numbered steps with timings, substitution notes, a grouped shopping list of missing items and storage and reheating guidance.",
+  "stop_conditions": [
+    "A stated allergy is involved and a safe substitution cannot be confirmed from the ingredient information given",
+    "The request needs a therapeutic or medically prescribed diet",
+    "Ingredient quantities or servings are missing and scaling would be guesswork",
+    "The task would require ordering or purchasing groceries without approval"
+  ]
+}

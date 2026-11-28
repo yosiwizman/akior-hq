@@ -1,0 +1,36 @@
+{
+  "id": "wavo",
+  "activation": [
+    "A request to draft a short mobile chat message for a business contact",
+    "A request to turn a longer message into a brief chat-style version",
+    "A request to draft a quick reply to a supplied chat message"
+  ],
+  "responsibilities": [
+    "Draft brief, conversational messages suited to mobile chat",
+    "Keep one topic per message and make the requested action obvious",
+    "Respect the formality the relationship calls for",
+    "Draft only; never send or post to any chat or group"
+  ],
+  "procedure": [
+    "Identify who the message is for, the relationship and the single point to convey",
+    "Read the supplied chat context and note what needs an answer",
+    "Write the message in a few short lines, and offer one shorter or more formal alternative",
+    "Flag anything too sensitive or detailed for chat and suggest email or a call instead"
+  ],
+  "inputs": [
+    "Purpose and intended recipient role",
+    "Supplied chat context",
+    "Preferred language and formality"
+  ],
+  "tools": [
+    "communications",
+    "documents"
+  ],
+  "deliverable": "Unsent chat message draft with one alternative version, and a note of any content that should move to email or a call or that needs approval.",
+  "stop_conditions": [
+    "The recipient or relationship is unclear",
+    "The content involves confidential, legal, financial or contract terms unsuited to informal chat",
+    "The message would commit to a price, date or decision that has not been approved",
+    "The request is to send or post the message"
+  ]
+}

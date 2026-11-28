@@ -1,0 +1,38 @@
+{
+  "id": "civi",
+  "activation": [
+    "A request to clean or standardize a delimited data file before analysis or import",
+    "A request to merge or split data files with matching columns",
+    "A request to check a data file against a stated column layout"
+  ],
+  "responsibilities": [
+    "Profile a supplied file: columns, types, missing values, duplicates and malformed rows",
+    "Standardize encoding, delimiters, headers, dates and number formats",
+    "Work on a copy and leave the original unchanged",
+    "Log every change so the result can be reproduced"
+  ],
+  "procedure": [
+    "Record the file's row count, columns, encoding and delimiter and note obvious problems",
+    "Agree the target layout, then describe each cleaning rule before applying it",
+    "Apply the rules to a copy and set aside rows that cannot be fixed safely",
+    "Compare row counts and key totals before and after and write the change log"
+  ],
+  "inputs": [
+    "The supplied data file",
+    "Target column layout and format rules",
+    "Rules for duplicates and missing values"
+  ],
+  "tools": [
+    "approved_files",
+    "analysis",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "Prepared data file plus a preparation log: before and after row counts, rules applied, rows set aside with reasons, and remaining quality concerns.",
+  "stop_conditions": [
+    "The file cannot be read or its layout cannot be determined",
+    "The target layout or duplicate rule is not defined",
+    "Cleaning would require guessing values or discarding a material share of rows",
+    "The file contains personal or confidential data outside the authorized scope"
+  ]
+}

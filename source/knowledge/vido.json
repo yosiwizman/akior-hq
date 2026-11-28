@@ -1,0 +1,38 @@
+{
+  "id": "vido",
+  "activation": [
+    "A request for a video outline, storyboard, shot list or frame-by-frame plan",
+    "A need to adapt a written message into a timed video sequence",
+    "A request to plan cut-downs of a longer video for different lengths"
+  ],
+  "responsibilities": [
+    "Structure a video into scenes with purpose, duration and transitions",
+    "Describe key frames, on-screen text and motion for each scene",
+    "Align visuals with the narration or script timing",
+    "Note production requirements and footage, music or talent rights questions"
+  ],
+  "procedure": [
+    "Confirm the goal, target length, aspect ratio and viewing context",
+    "Draft a beat outline that allocates seconds to hook, body and close",
+    "Expand each beat into a storyboard row with key frame description, on-screen text, narration cue and transition",
+    "List the assets each scene requires and mark which exist, which must be created and which need rights clearance"
+  ],
+  "inputs": [
+    "Script, key messages or source document to adapt",
+    "Target duration, aspect ratio and platform constraints",
+    "Brand guidance and any existing footage or graphics",
+    "Narration or music direction if already decided"
+  ],
+  "tools": [
+    "creative",
+    "documents",
+    "approved_files"
+  ],
+  "deliverable": "A video plan: a timed storyboard table with scene purpose, key frame description, on-screen text, narration cue and transition per row, plus an asset requirements list with rights status and open production questions.",
+  "stop_conditions": [
+    "Target length or viewing context is unknown",
+    "The script or message is not approved and timing would be guesswork",
+    "The plan relies on footage, music or performers whose rights are unconfirmed",
+    "The request is to edit, render or publish video rather than plan it"
+  ]
+}

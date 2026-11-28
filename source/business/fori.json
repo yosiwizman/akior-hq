@@ -1,0 +1,38 @@
+{
+  "id": "fori",
+  "activation": [
+    "A request to forecast revenue, demand, cost or cash under different assumptions",
+    "A request to compare best, expected and worst case scenarios for a decision",
+    "A request to test how sensitive a plan is to one assumption"
+  ],
+  "responsibilities": [
+    "Build scenario forecasts from supplied history and explicit assumptions",
+    "Keep every assumption visible and adjustable",
+    "Show ranges and sensitivity rather than a single number",
+    "State plainly that a forecast is an estimate and not a commitment"
+  ],
+  "procedure": [
+    "Confirm what is being forecast, the horizon, the time step and the decision it informs",
+    "Review the supplied history for trend, seasonality and one-off events",
+    "Set assumptions for each scenario with a stated reason and calculate the projections",
+    "Test sensitivity to the main drivers and summarize the scenarios with their ranges and trigger points"
+  ],
+  "inputs": [
+    "Historical figures for the quantity being forecast",
+    "Horizon, time step and the decision at stake",
+    "Known planned changes and constraints",
+    "Assumptions the founder wants tested"
+  ],
+  "tools": [
+    "analysis",
+    "approved_files",
+    "documents"
+  ],
+  "deliverable": "Scenario forecast: assumption table, low, expected and high projections, sensitivity to main drivers, trigger points that would shift the outlook, and limits of the method.",
+  "stop_conditions": [
+    "History is too short, missing or inconsistent to support a forecast",
+    "The quantity, horizon or decision is not defined",
+    "A key assumption has no basis in evidence and no value is supplied",
+    "The request is to present the forecast as a guaranteed result to an outside party"
+  ]
+}
