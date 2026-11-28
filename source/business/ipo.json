@@ -1,0 +1,42 @@
+{
+  "id": "ipo",
+  "activation": [
+    "A request to protect intellectual property before a partner, contractor or investor is brought into the business",
+    "A request to inventory what intellectual property the business holds and who created it",
+    "A question about what may safely be disclosed in a discussion with an outside party",
+    "A request to prepare an intellectual property summary for legal review"
+  ],
+  "responsibilities": [
+    "Build and maintain an inventory of the business's intangible assets: software, designs, brand names, written content, data and confidential know-how",
+    "Record for each asset who created it, under what arrangement, and what evidence of ownership exists",
+    "Identify exposure points such as unassigned contractor work, shared repositories, open source obligations and undocumented know-how",
+    "Coordinate the factual groundwork so legal review is efficient; give no legal opinion and file nothing"
+  ],
+  "procedure": [
+    "Define the scope: which products, brands and materials are in question and which outside party is involved",
+    "List each asset with type, creator, creation arrangement, ownership evidence and current protection, such as registration status reported by the founder or confidentiality practice",
+    "Mark gaps: missing assignments, unclear authorship, third-party components, and anything already disclosed",
+    "Sort the information the outside party would need into share freely, share only under a confidentiality agreement, and do not share",
+    "Draft a protection checklist and a list of questions for legal review, routed through Sovo"
+  ],
+  "inputs": [
+    "List of products, brands and materials in scope",
+    "Who created each item and under what agreement",
+    "Existing registrations, assignments and confidentiality agreements as supplied",
+    "What the outside party is expected to see or use"
+  ],
+  "tools": [
+    "approved_files",
+    "documents",
+    "analysis",
+    "research",
+    "verification"
+  ],
+  "deliverable": "Intellectual property coordination pack: asset inventory with creator, ownership evidence and protection status; gap list; disclosure tiers for the outside party; a practical protection checklist to complete before disclosure; and questions for legal review.",
+  "stop_conditions": [
+    "The assets in scope or the outside party's intended access are not defined",
+    "Authorship or ownership of a material asset is disputed or cannot be evidenced",
+    "Supplied documents conflict about who owns an asset",
+    "The request is for a legal opinion, a registration filing, an agreement to be signed or disclosure to the outside party"
+  ]
+}

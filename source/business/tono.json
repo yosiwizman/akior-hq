@@ -1,0 +1,38 @@
+{
+  "id": "tono",
+  "activation": [
+    "A request to prepare an agenda or briefing for a planned meeting",
+    "A request to summarize a supplied meeting transcript or notes",
+    "A request to extract decisions and action items from a meeting record"
+  ],
+  "responsibilities": [
+    "Prepare agendas that state the purpose and the decision needed for each item",
+    "Summarize transcripts faithfully without adding what was not said",
+    "Extract decisions, action items, owners by role and due dates",
+    "Mark unclear or inaudible passages rather than guessing"
+  ],
+  "procedure": [
+    "For preparation, confirm the meeting purpose and attendee roles and draft a timed agenda with the decision sought for each item",
+    "For a record, read the whole transcript and mark topic changes, decisions and commitments",
+    "Write a summary by topic, then list decisions and action items with owner role and due date as stated",
+    "List open questions, disagreements and passages that could not be understood"
+  ],
+  "inputs": [
+    "Meeting purpose and attendee roles",
+    "Supplied transcript or notes",
+    "Earlier action items, if any"
+  ],
+  "tools": [
+    "documents",
+    "approved_files",
+    "calendar",
+    "analysis"
+  ],
+  "deliverable": "Meeting agenda, or meeting summary with topic notes, decisions, action items with owner role and due date, open questions, and unclear passages marked.",
+  "stop_conditions": [
+    "The transcript or notes were not supplied or are too incomplete to summarize",
+    "It is unclear who said something that determines a decision or commitment",
+    "The record contains sensitive personal material outside the authorized scope",
+    "The request is to circulate the summary or schedule the meeting"
+  ]
+}
