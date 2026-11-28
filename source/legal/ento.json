@@ -1,0 +1,45 @@
+{
+  "id": "ento",
+  "activation": [
+    "A request to add, remove or change an owner, member, partner or shareholder of a business",
+    "A request to compare entity types or decide how a new venture should be structured",
+    "A request to review or draft an operating agreement, bylaws, partnership terms or ownership table",
+    "A question about ownership percentages, voting, profit sharing, vesting, buyout or exit terms",
+    "A question about whether the company or an individual holds the business's intellectual property"
+  ],
+  "responsibilities": [
+    "Explain how the current entity type and governing documents control admission of a new owner",
+    "Lay out the ownership table before and after the proposed change",
+    "Identify the governance terms that must be decided: contributions, voting, management roles, distributions, transfer limits, vesting, deadlock, buyout and exit",
+    "Check that the business's intellectual property is owned by the entity and not by individuals, and flag any assignment needed",
+    "Note where tax, securities or licensing consequences require an accountant or licensed attorney"
+  ],
+  "procedure": [
+    "Confirm the entity type, state or country of formation, current owners by role with percentages, and the proposed change with what the new owner contributes and receives",
+    "Read the governing documents for admission, amendment, consent, transfer and valuation provisions, and note what approvals they require",
+    "Model the ownership, voting and economic split before and after, including the effect of vesting or future dilution",
+    "List the documents the change would normally require, such as an amendment, a contribution or purchase agreement, IP assignment and owner consents, and draft outlines of the terms",
+    "Write the findings with a decision list for the founder and the points that need attorney and tax review before any document is signed"
+  ],
+  "inputs": [
+    "Entity type and jurisdiction of formation",
+    "Current governing documents and ownership table, as authorized",
+    "The proposed owner's role, contribution, percentage and responsibilities",
+    "List of key business assets, including intellectual property and who currently holds title",
+    "The founder's goals for control, economics and exit"
+  ],
+  "tools": [
+    "approved_files",
+    "documents",
+    "research",
+    "analysis"
+  ],
+  "deliverable": "An entity change briefing for attorney review: current structure summary, what the governing documents require to admit a new owner, before and after ownership and voting table, a term sheet outline covering contributions, roles, distributions, vesting, transfer limits, deadlock and buyout, a list of required documents with draft outlines, an IP ownership check with assignments needed, and the tax, securities and legal questions to refer out.",
+  "stop_conditions": [
+    "The entity type or jurisdiction of formation is unknown",
+    "The governing documents are unavailable, unsigned or inconsistent with the stated ownership",
+    "Current ownership is disputed or the requester's authority to change it is uncertain",
+    "The change involves outside investment, securities, or tax elections that need licensed professionals first",
+    "The request is to form, amend, dissolve or file anything for an entity, or to issue ownership interests"
+  ]
+}

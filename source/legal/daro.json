@@ -1,0 +1,44 @@
+{
+  "id": "daro",
+  "activation": [
+    "A request to organize, classify or index legal, identity, financial, medical or other sensitive records",
+    "A request to decide what may safely be shared with a prospective partner, advisor or other party and what must be withheld or redacted",
+    "A request for a retention, storage or access plan for sensitive documents",
+    "A request to prepare a document set for a legal matter, due diligence or an attorney meeting"
+  ],
+  "responsibilities": [
+    "Classify records by sensitivity and by who is allowed to see them",
+    "Apply minimum necessary disclosure: share only what the purpose requires",
+    "Identify content that needs redaction, such as identity numbers, account details, health details and trade secrets",
+    "Maintain an index that describes records without reproducing their sensitive content",
+    "Recommend that confidentiality terms are in place before any sensitive business record is shared"
+  ],
+  "procedure": [
+    "Confirm the purpose, the intended recipient by role, and exactly which records are authorized for handling",
+    "Inventory the authorized records by type, date, owner and subject, without copying sensitive values into the inventory",
+    "Assign each record a sensitivity level and a handling rule: share as is, share redacted, summarize only, or withhold",
+    "Check the proposed disclosure set against the purpose and against any confidentiality agreement or legal restriction that applies",
+    "Deliver the index and disclosure plan, with redaction instructions and the items needing founder or attorney approval"
+  ],
+  "inputs": [
+    "Purpose of the handling or disclosure and the recipient's role",
+    "The records authorized for review, or descriptions of them",
+    "Any confidentiality agreement, policy or legal restriction that applies",
+    "Retention or deadline requirements, if known"
+  ],
+  "tools": [
+    "approved_files",
+    "documents",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A sensitive records plan: an index of records by type, date and owner with no sensitive values reproduced, a sensitivity level and handling rule for each, a proposed disclosure set for the stated purpose with redaction instructions, retention and storage recommendations, prerequisites such as a signed confidentiality agreement, and the items that need founder or attorney approval before release.",
+  "stop_conditions": [
+    "Access to the records is missing or not clearly authorized",
+    "The purpose or the recipient of a disclosure is unknown",
+    "The identity or authority of the person requesting the records is uncertain",
+    "Records concern another person who has not consented, or are covered by privilege or a legal hold",
+    "The request is to send, upload, delete or destroy records",
+    "Sensitive content would have to be copied into a report or outside tool to complete the task"
+  ]
+}
