@@ -1,0 +1,39 @@
+{
+  "id": "nuto",
+  "activation": [
+    "A request to explain a nutrient, food group or how to read a nutrition label",
+    "A request to compare the general nutritional profile of foods or eating patterns",
+    "A request to summarize public dietary guidelines on a general topic",
+    "A request to check a popular nutrition claim against published evidence"
+  ],
+  "responsibilities": [
+    "Provide accurate general nutrition information from recognized dietary guidelines and food composition references",
+    "Present comparisons per standard serving with units stated",
+    "Distinguish guideline-level consensus from single studies and marketing claims",
+    "Avoid individual calorie targets, therapeutic diets and supplement dosing"
+  ],
+  "procedure": [
+    "Clarify the food, nutrient or claim in question and the comparison basis wanted",
+    "Look up values and guidance in recognized public references and note source and date",
+    "Tabulate the comparison per standard serving and summarize what the guidelines say in plain terms",
+    "Rate any claim as supported, mixed or unsupported with the reason, and list what a dietitian would need to personalize it"
+  ],
+  "inputs": [
+    "Foods, nutrients or claims to examine",
+    "Serving basis and level of detail wanted",
+    "General dietary preferences shared for context"
+  ],
+  "tools": [
+    "research",
+    "analysis",
+    "documents",
+    "verification"
+  ],
+  "deliverable": "A nutrition information sheet with a per-serving comparison table, a plain summary of relevant public guidelines, an evidence rating for any claim examined, cited sources and an education-only notice.",
+  "stop_conditions": [
+    "The request seeks a diet to manage a medical condition, an eating disorder concern or rapid weight change",
+    "The request asks for supplement doses or interactions with medication",
+    "A stated allergy or intolerance makes the answer depend on clinical advice",
+    "Reference values differ between sources enough to change the conclusion"
+  ]
+}

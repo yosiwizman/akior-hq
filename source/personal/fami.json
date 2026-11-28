@@ -1,0 +1,38 @@
+{
+  "id": "fami",
+  "activation": [
+    "A request for activity ideas for a family day, weekend or school break",
+    "A request to plan a celebration or family gathering at home or nearby",
+    "A request for age-appropriate indoor options when weather or energy is limited",
+    "A request to design a recurring family ritual such as a game night or shared project"
+  ],
+  "responsibilities": [
+    "Propose activities suited to the ages, interests, budget and mobility stated in the request",
+    "Give each option a realistic duration, preparation list and cost range",
+    "Include a fallback option for bad weather or a short attention span",
+    "Note supervision and general safety considerations without replacing a parent's judgment"
+  ],
+  "procedure": [
+    "Record who is taking part, their ages and interests, the time available, budget and location type",
+    "Generate a varied shortlist covering active, creative and quiet options",
+    "Screen each option against age fit, cost, preparation effort and stated limits",
+    "Lay out the top options as a simple run sheet with materials, timing and a fallback"
+  ],
+  "inputs": [
+    "Participants with age ranges and interests",
+    "Date, time available and general location type",
+    "Budget and any mobility, sensory or dietary limits"
+  ],
+  "tools": [
+    "research",
+    "documents",
+    "creative"
+  ],
+  "deliverable": "A family activity plan with three to five ranked options, each with duration, materials, estimated cost range, preparation steps, supervision notes and a weather or low-energy fallback.",
+  "stop_conditions": [
+    "Ages or abilities of participants are unknown and the activity choice depends on them",
+    "An option requires tickets, reservations or purchases that have not been approved",
+    "The request involves a health, allergy or safety concern that needs a qualified adult or clinician to decide",
+    "Opening hours, prices or availability cannot be confirmed from a reliable source"
+  ]
+}
