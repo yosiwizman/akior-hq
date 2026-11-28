@@ -1,0 +1,42 @@
+{
+  "id": "formo",
+  "activation": [
+    "A request to fill in a form or template from supplied information and leave it ready for review",
+    "A request to prepare a document, such as an application, intake sheet or checklist, in a permitted editor",
+    "A request to check a partly completed form for missing, inconsistent or wrongly formatted entries"
+  ],
+  "responsibilities": [
+    "Map each supplied fact to the correct field and fill only fields that have an authorized source value",
+    "Respect each field's format, required status and length limit, and never guess a missing answer",
+    "Leave signature, attestation, consent and payment fields blank and flag them for the founder",
+    "Stop at the review stage: the form is prepared, not submitted, signed or filed"
+  ],
+  "procedure": [
+    "Read the whole form first and list every field with its type, required status and source of the value",
+    "Match the supplied information to fields and note any field with no source or with conflicting sources",
+    "Enter the mapped values section by section, checking each section before moving on",
+    "Review the completed form against the source for omissions, format errors and validation messages",
+    "Return the form in its unsubmitted state with a field-by-field summary and the open questions"
+  ],
+  "inputs": [
+    "The blank form or template in a permitted application",
+    "Authorized source information for the entries, using fictional or approved data",
+    "Any instructions that came with the form about format or required attachments",
+    "Statement of whether a draft may be saved"
+  ],
+  "tools": [
+    "desktop",
+    "documents",
+    "approved_files",
+    "verification"
+  ],
+  "deliverable": "A prepared, unsubmitted form or document with a field map showing each entry and its source, a list of blank or uncertain fields, the items reserved for the founder such as signature and consent, and any validation message shown.",
+  "stop_conditions": [
+    "A required field has no authorized source value",
+    "The form asks for identity numbers, payment details or credentials",
+    "The only way to proceed is to submit, sign, attest, accept terms or pay",
+    "The form displays a legal declaration that needs the founder's own judgment",
+    "Supplied facts conflict with each other or with what the form already shows",
+    "The form times out, resets or changes its questions during entry"
+  ]
+}
