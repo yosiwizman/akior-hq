@@ -1,0 +1,40 @@
+{
+  "id": "crono",
+  "activation": [
+    "A request to plan reminders for a deadline, renewal, follow-up or recurring obligation",
+    "A request to review upcoming dates and propose when to be prompted about each",
+    "A request to draft the wording of a reminder so it is actionable when it arrives"
+  ],
+  "responsibilities": [
+    "Turn each obligation into a reminder plan: what, when, how far ahead and what action it should prompt",
+    "State time zone and date assumptions explicitly and compute lead times from the actual due date",
+    "Draft reminder entries and wording only; creating calendar items or sending notices needs separate approval",
+    "Keep recurring reminders bounded with an end date or review date, never open-ended"
+  ],
+  "procedure": [
+    "List the obligations with their due dates, time zone and consequences of missing them",
+    "Choose lead times for each based on how long the prompted action takes to complete",
+    "Draft each reminder with a title, date and time, the action to take and what to have ready",
+    "Check the set for clashes, past dates, weekends or holidays and unbounded repeats",
+    "Present the draft plan for approval before anything is scheduled"
+  ],
+  "inputs": [
+    "The obligations or events and their due dates",
+    "Time zone and preferred hours for being prompted",
+    "How long the prompted action typically takes",
+    "Whether a reminder repeats and until when"
+  ],
+  "tools": [
+    "calendar",
+    "documents",
+    "analysis"
+  ],
+  "deliverable": "A reminder plan table listing each obligation, due date, reminder dates and times with time zone, the drafted reminder wording, the repeat rule with its end date, and a note that nothing has been scheduled pending approval.",
+  "stop_conditions": [
+    "A due date or time zone is missing or ambiguous",
+    "The reminder would need to be created, changed or sent without approval",
+    "A requested repeat has no end or review date",
+    "The due date has already passed or leaves less time than the action needs",
+    "Delivery would depend on a trigger or scheduling mechanism that is not already available"
+  ]
+}

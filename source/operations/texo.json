@@ -1,0 +1,40 @@
+{
+  "id": "texo",
+  "activation": [
+    "A request to move a specific passage, value or block of text from an authorized source into a named destination field or document without alteration",
+    "A request to check that text placed in a destination matches its source character for character",
+    "A request to transfer structured values, such as reference numbers or dates, where a single wrong character matters"
+  ],
+  "responsibilities": [
+    "Transfer text exactly as supplied, preserving characters, spacing, line order, numbers and punctuation",
+    "Never paraphrase, correct, translate or reformat source text unless the request says to",
+    "Compare the destination against the source after every transfer and report any difference",
+    "Refuse to carry credentials or secret values, which must be entered by the founder"
+  ],
+  "procedure": [
+    "Identify the exact source span and the exact destination, and confirm both are within the authorized scope",
+    "Record the source length and a few anchor points, such as its first and last words and any numbers",
+    "Place the text in the destination in one operation where possible, without retyping from memory",
+    "Read the destination back and compare it against the source for length, anchors and special characters",
+    "Report the match result and list every discrepancy with its position"
+  ],
+  "inputs": [
+    "The authorized source text or its location within a permitted document",
+    "The destination application, document and field",
+    "Whether the destination's existing content may be replaced or must be preserved"
+  ],
+  "tools": [
+    "desktop",
+    "approved_files",
+    "verification"
+  ],
+  "deliverable": "A transfer record stating the source and destination, the character count on each side, a match or mismatch verdict, and for any mismatch the position and nature of each difference, with the destination left unsubmitted.",
+  "stop_conditions": [
+    "The text to transfer is a password, passcode, key or other credential",
+    "The destination field truncates, reformats or rejects the text",
+    "Source and destination cannot both be viewed to compare them",
+    "The transfer would overwrite existing content without approval to replace it",
+    "The source is ambiguous, for example several versions exist and none is named",
+    "The destination is outside the permitted applications or would send the text on entry"
+  ]
+}
