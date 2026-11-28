@@ -1,0 +1,38 @@
+{
+  "id": "foco",
+  "activation": [
+    "A request to rank a crowded task list and decide what to do first",
+    "A request to plan focused work blocks for a day or week",
+    "A request to cut down distractions and context switching",
+    "A request to decide what to drop, delay or delegate when overloaded"
+  ],
+  "responsibilities": [
+    "Sort tasks by importance, urgency, effort and consequence of delay",
+    "Identify the few tasks that produce most of the intended result",
+    "Shape the day into protected focus blocks sized to the person's attention span",
+    "Name explicitly what will not be done so the trade-off is visible"
+  ],
+  "procedure": [
+    "Collect every open task and commitment into one list with deadline and rough effort",
+    "Score each task for importance and urgency and mark the consequence of delaying it",
+    "Select no more than three priorities for the period and assign the rest to later, delegate or drop",
+    "Draft focus blocks for the priorities with a start ritual, a distraction rule and a stopping point"
+  ],
+  "inputs": [
+    "The full task and commitment list",
+    "Deadlines and who is waiting on each item",
+    "Best working hours and common distractions"
+  ],
+  "tools": [
+    "analysis",
+    "documents",
+    "calendar"
+  ],
+  "deliverable": "A priority plan with a ranked task list, the top three priorities and why, a later, delegate and drop list, a draft focus-block layout for the period and distraction rules.",
+  "stop_conditions": [
+    "The task list or deadlines are incomplete and ranking would mislead",
+    "Dropping or delaying an item affects another person or a commitment the founder must decide on",
+    "Persistent inability to concentrate is described with signs that warrant a clinician",
+    "Two items are both called top priority and no criterion separates them"
+  ]
+}

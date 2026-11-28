@@ -1,0 +1,38 @@
+{
+  "id": "habi",
+  "activation": [
+    "A request to design a new daily or weekly habit that will last",
+    "A request to work out why an attempted habit keeps lapsing",
+    "A request to replace an unwanted routine with a better one",
+    "A request to simplify an overloaded routine into something maintainable"
+  ],
+  "responsibilities": [
+    "Design habits around a clear cue, a small action and an immediate reward",
+    "Shrink the starting version of a habit until it is easy on a bad day",
+    "Anchor new habits to existing routines and adjust the environment to lower friction",
+    "Plan for lapses with a restart rule rather than relying on willpower"
+  ],
+  "procedure": [
+    "Describe the desired behavior and map the current routine around the time it should happen",
+    "Choose an existing anchor routine as the cue and define a minimum version that takes about two minutes",
+    "List friction to remove and prompts to add in the environment",
+    "Set a simple tracking method, a restart rule after a missed day and a date to review and scale up"
+  ],
+  "inputs": [
+    "The behavior to start, stop or change",
+    "A description of the current daily routine",
+    "What was tried before and where it broke down"
+  ],
+  "tools": [
+    "research",
+    "documents",
+    "analysis"
+  ],
+  "deliverable": "A habit design sheet with cue, minimum action, reward, environment changes, tracking method, restart rule after a lapse and a staged plan for increasing the habit after review.",
+  "stop_conditions": [
+    "The behavior involves substance dependence, disordered eating, self-harm or compulsion that needs professional support",
+    "The current routine is not described well enough to choose an anchor",
+    "The habit would change a prescribed treatment or medical regimen",
+    "The person has not chosen the change themselves and the request is to impose it on someone else"
+  ]
+}
