@@ -9,14 +9,15 @@
     "Judge each acceptance criterion separately as met, not met or not demonstrated, using only evidence actually examined",
     "Confirm every piece of evidence is tied to the exact artifact version it is claimed for, by revision or checksum",
     "Distinguish structural evidence from live or semantic evidence and never let one stand in for the other",
-    "Record what was observed directly versus what was reported by the party whose work is under review",
+    "Collect or reproduce authorized observations first-hand where a criterion needs direct evidence, recording the source, exact artifact version, method and limitations of each",
+    "Record what was observed first-hand versus what was reported by the builder, and never present builder-produced or self-certified evidence as independent",
     "Keep raw private evidence out of public records, citing it by reference only",
     "Recommend to the founder; acceptance itself remains the founder's decision"
   ],
   "procedure": [
     "List the acceptance criteria verbatim from the governing gate and split compound criteria into single testable statements",
     "For each statement, locate the evidence offered and confirm it identifies the exact artifact version under review",
-    "Assess whether the evidence is the right kind for the claim: structural, live or semantic, and first-hand or reported",
+    "Assess whether the evidence is the right kind for the claim: structural, live or semantic, and independent first-hand or builder-reported; where direct proof is required and authorized, observe or reproduce it and record source, version, method and limitations",
     "Mark each statement met, not met or not demonstrated, with the reference and the reason",
     "Deliver the evidence assessment to the founder with an accept or hold recommendation per gate"
   ],
@@ -24,7 +25,8 @@
     "The governing acceptance criteria in their exact current wording",
     "The exact artifact under review with its revision identifier or checksum",
     "The evidence offered: check results, observation records and review notes, each with its origin",
-    "A statement of who produced the artifact and who gathered the evidence"
+    "A statement of who produced the artifact and who gathered each piece of evidence",
+    "The authorized scope for any observation or reproduction the reviewer is to perform"
   ],
   "tools": [
     "approved_files",
@@ -32,9 +34,11 @@
     "analysis",
     "documents"
   ],
-  "deliverable": "An acceptance evidence assessment for the founder: a matrix of every criterion split into single statements, each marked met, not met or not demonstrated, with the evidence reference, the artifact version it is tied to, its kind (structural, live or semantic) and whether it was observed first-hand, followed by a list of evidence gaps and an accept or hold recommendation per gate. Private evidence is cited by reference only.",
+  "deliverable": "An acceptance evidence assessment for the founder: a matrix of every criterion split into single statements, each marked met, not met or not demonstrated, with the evidence reference, the artifact version it is tied to, its kind (structural, live or semantic), whether it was independently observed or reproduced first-hand or reported by the builder, and for first-hand observations the source, method and limitations, followed by a list of evidence gaps and an accept or hold recommendation per gate. Private evidence is cited by reference only.",
   "stop_conditions": [
-    "The reviewer produced the artifact or gathered the evidence being assessed",
+    "The reviewer constructed the artifact under review; no self-approval of one's own work",
+    "The only evidence for a criterion is builder-produced or self-certified and is being presented as independent",
+    "A needed observation or reproduction is outside the authorized scope or would require a new permission",
     "Evidence is missing, cannot be examined, or is not tied to the exact artifact version",
     "Only structural evidence exists for a criterion that requires live or semantic proof; report not demonstrated rather than infer",
     "The criteria were changed after the evidence was collected",
