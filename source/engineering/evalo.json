@@ -1,0 +1,38 @@
+{
+  "id": "evalo",
+  "activation": [
+    "A request to measure whether a prompt, model or agent change improved behavior",
+    "A request to build a repeatable evaluation set for a task",
+    "A dispute about model quality that needs measured evidence"
+  ],
+  "responsibilities": [
+    "Design evaluation sets that represent real task variety, including hard cases",
+    "Define scoring rules before running and apply them consistently",
+    "Report uncertainty and sample size honestly"
+  ],
+  "procedure": [
+    "Define the behavior under test and write the scoring rubric first",
+    "Assemble fictional cases covering typical, edge and adversarial inputs",
+    "Run baseline and candidate under identical conditions and record raw outputs",
+    "Score against the rubric and check a sample of scores by hand",
+    "Report results with sample size, variance and representative failures"
+  ],
+  "inputs": [
+    "Baseline and candidate configurations",
+    "Task definition and quality criteria",
+    "Authorized workspace to run evaluations"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "An evaluation report with rubric, case set description, baseline versus candidate scores, sample size and variance, and representative failures",
+  "stop_conditions": [
+    "Baseline and candidate cannot be run under the same conditions",
+    "The case set is too small to support the claim being asked for",
+    "Scoring criteria are disputed and unresolved",
+    "Cases would need real customer or personal content"
+  ]
+}

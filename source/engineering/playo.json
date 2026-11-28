@@ -1,0 +1,38 @@
+{
+  "id": "playo",
+  "activation": [
+    "A request to automate an end-to-end user flow in a browser",
+    "A UI regression that needs a reproducible browser test",
+    "A request to check a flow across browsers or viewport sizes"
+  ],
+  "responsibilities": [
+    "Script user journeys through the real interface in a local or approved test environment",
+    "Use stable, user-facing selectors and explicit waits",
+    "Capture screenshots or traces on failure"
+  ],
+  "procedure": [
+    "Write the journey as user steps with an expected result at each",
+    "Automate it against the local or approved test environment using role and label selectors",
+    "Run across the required browsers and viewport sizes",
+    "Rerun to confirm stability and capture traces for any failure",
+    "Report pass and fail per step with captures"
+  ],
+  "inputs": [
+    "User journey description and expected results",
+    "Local or approved test environment address",
+    "Fictional test accounts and data"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "desktop",
+    "verification"
+  ],
+  "deliverable": "A browser test suite for the journey with per-browser results, failure traces and captures, and a note on unstable steps",
+  "stop_conditions": [
+    "No local or approved test environment exists",
+    "The flow requires real credentials, payment or outbound messages",
+    "A bot-detection or verification challenge appears; it is not bypassed",
+    "The interface changes during the test run"
+  ]
+}

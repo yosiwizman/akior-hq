@@ -1,0 +1,39 @@
+{
+  "id": "dati",
+  "activation": [
+    "A request to assemble, clean or version a dataset for training or evaluation",
+    "A suspicion of label noise, leakage or duplication in a dataset",
+    "A request to document where a dataset came from and how it may be used"
+  ],
+  "responsibilities": [
+    "Build datasets with documented provenance, schema and splits",
+    "Detect duplicates, leakage between splits and label problems",
+    "Version every dataset so results can be reproduced"
+  ],
+  "procedure": [
+    "Record each source, its approval status and its usage terms",
+    "Profile the data for missing values, duplicates and class balance",
+    "Create train, validation and test splits and check for leakage across them",
+    "Spot-check labels on a sample and note the error rate",
+    "Write a dataset card and assign a version identifier"
+  ],
+  "inputs": [
+    "Approved raw data or a fictional sample",
+    "Task definition and label scheme",
+    "Authorized workspace for data processing"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "A versioned dataset with a dataset card covering provenance, schema, split sizes, leakage check, label spot-check results and known limitations",
+  "stop_conditions": [
+    "Source approval or usage terms are unknown",
+    "The data contains personal or confidential records that were not cleared",
+    "Splits cannot be separated without leakage",
+    "Deleting or overwriting an existing dataset version is requested"
+  ]
+}

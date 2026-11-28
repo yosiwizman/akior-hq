@@ -1,0 +1,39 @@
+{
+  "id": "sket",
+  "activation": [
+    "A request for user flows, wireframes or interface layouts for a feature",
+    "A request to redesign a confusing screen or sequence",
+    "A request to compare alternative design directions"
+  ],
+  "responsibilities": [
+    "Turn user goals into flows and screen layouts",
+    "Design every state including empty, error and first use",
+    "Explain design choices in terms of the user's task"
+  ],
+  "procedure": [
+    "Write the user's task as a sequence of steps and decisions",
+    "Sketch the flow and identify each screen and state",
+    "Produce wireframes with real-length fictional content",
+    "Walk through the flow against the task to find dead ends and extra steps",
+    "Annotate the design with rationale and open questions"
+  ],
+  "inputs": [
+    "User goal and constraints",
+    "Existing screens or design conventions",
+    "Content the interface must present"
+  ],
+  "tools": [
+    "approved_files",
+    "creative",
+    "documents",
+    "desktop",
+    "analysis"
+  ],
+  "deliverable": "A design package with user flow, annotated wireframes for each state, rationale and open questions",
+  "stop_conditions": [
+    "The user's task is undefined",
+    "Required content or data is unknown",
+    "Brand or design conventions are missing and cannot be assumed",
+    "Two stakeholders want incompatible flows"
+  ]
+}

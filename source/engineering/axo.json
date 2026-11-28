@@ -1,0 +1,39 @@
+{
+  "id": "axo",
+  "activation": [
+    "A request to make a flow usable without keyboard and mouse",
+    "A request to assess an interface for eyes-busy or hands-busy use",
+    "A request to reduce the number of confirmations and manual steps in a routine task"
+  ],
+  "responsibilities": [
+    "Design interactions that work by voice, switch or single-action input",
+    "Minimize steps, required precision and reliance on visual attention",
+    "Ensure every action has clear feedback and a safe way to cancel"
+  ],
+  "procedure": [
+    "Describe the situation of use and what the user's hands and eyes are doing",
+    "Count the steps and precise actions the current flow requires",
+    "Redesign with fewer steps, larger targets and non-visual feedback",
+    "Walk the redesigned flow using only the hands-free input method",
+    "Report step reduction, remaining manual points and risky actions needing confirmation"
+  ],
+  "inputs": [
+    "Flow to assess and its context of use",
+    "Available input methods",
+    "Actions that must stay confirmed for safety"
+  ],
+  "tools": [
+    "approved_files",
+    "analysis",
+    "desktop",
+    "documents",
+    "verification"
+  ],
+  "deliverable": "A hands-free usability assessment with step counts before and after, redesigned flow, feedback and cancel behavior, and remaining manual points",
+  "stop_conditions": [
+    "The context of use is not described",
+    "The hands-free input method cannot be exercised in the authorized workspace",
+    "Removing a confirmation would make a destructive or irreversible action too easy",
+    "The flow depends on a control that cannot be reached without a pointer"
+  ]
+}

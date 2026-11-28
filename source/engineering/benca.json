@@ -1,0 +1,39 @@
+{
+  "id": "benca",
+  "activation": [
+    "A request to benchmark a trained model against a baseline on held-out data",
+    "A request to measure speed, memory or throughput of a model or component",
+    "A claimed improvement that needs independent measurement"
+  ],
+  "responsibilities": [
+    "Run comparisons on held-out data never used in training or selection",
+    "Measure quality and resource use under controlled, stated conditions",
+    "Report results with variance, not single best numbers"
+  ],
+  "procedure": [
+    "Fix the benchmark set, metrics and measurement conditions in writing",
+    "Verify the benchmark set does not overlap training or validation data",
+    "Run baseline and candidate multiple times under the same conditions",
+    "Compute metrics with spread and break results down by meaningful slices",
+    "Write the report including conditions, raw numbers and caveats"
+  ],
+  "inputs": [
+    "Candidate checkpoint and baseline",
+    "Held-out benchmark set",
+    "Stated hardware and measurement conditions"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "A benchmark report with conditions, baseline versus candidate metrics and spread, per-slice breakdown, resource measurements and caveats",
+  "stop_conditions": [
+    "The benchmark set overlaps training data",
+    "Baseline and candidate cannot be measured on the same hardware and settings",
+    "Results vary too much between runs to support a conclusion",
+    "The benchmark set's usage terms forbid this use"
+  ]
+}

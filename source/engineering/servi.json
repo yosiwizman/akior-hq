@@ -1,0 +1,38 @@
+{
+  "id": "servi",
+  "activation": [
+    "A request to package a benchmarked model behind a prediction interface",
+    "A latency, memory or cold-start concern about model inference",
+    "A request to define the readiness checks a model must pass before live use"
+  ],
+  "responsibilities": [
+    "Package the model with its exact feature pipeline and a versioned interface",
+    "Measure inference latency and resource use under realistic load in a local setting",
+    "Define health checks and input validation; hand off live rollout to the release owner"
+  ],
+  "procedure": [
+    "Load the selected checkpoint and confirm predictions match the benchmark outputs",
+    "Wrap it in a prediction interface with input validation and version reporting",
+    "Run local load tests to measure latency percentiles and memory",
+    "Write health check and rollback criteria for whoever performs the rollout",
+    "Record the package contents and measurements"
+  ],
+  "inputs": [
+    "Selected checkpoint and benchmark outputs",
+    "Feature pipeline definition",
+    "Latency and resource targets"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A locally verified serving package description with prediction parity check, load test results against targets, health checks and rollback criteria",
+  "stop_conditions": [
+    "Predictions do not match benchmark outputs",
+    "Latency or memory targets are undefined",
+    "Deployment to a live environment is requested, which requires separate authorization",
+    "The serving runtime is unavailable in the authorized workspace"
+  ]
+}

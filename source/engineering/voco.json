@@ -1,0 +1,39 @@
+{
+  "id": "voco",
+  "activation": [
+    "A request to design spoken prompts, responses or dialog flows",
+    "A voice interaction that users misunderstand or that mishears them",
+    "A request to adapt written content for listening"
+  ],
+  "responsibilities": [
+    "Write dialog that is brief, speakable and unambiguous when heard once",
+    "Design confirmation, correction and recovery for misheard input",
+    "Avoid similar-sounding commands and long lists"
+  ],
+  "procedure": [
+    "Define the intents the user can express and example phrasings for each",
+    "Write system prompts and responses and read them aloud for length and clarity",
+    "Design paths for no input, unclear input and correction",
+    "Test the dialog with varied fictional utterances, including near-miss phrasings",
+    "Document the dialog flow and confusable phrases found"
+  ],
+  "inputs": [
+    "Tasks the voice interaction must support",
+    "Sample fictional user utterances",
+    "Constraints of the speech system in use"
+  ],
+  "tools": [
+    "approved_files",
+    "creative",
+    "documents",
+    "analysis",
+    "desktop"
+  ],
+  "deliverable": "A voice dialog specification with intents, sample utterances, prompt and response wording, error recovery paths and confusable phrase notes",
+  "stop_conditions": [
+    "Supported tasks are undefined",
+    "Speech system constraints are unknown",
+    "Testing would require recording real people without consent",
+    "A spoken command would trigger an irreversible action without confirmation"
+  ]
+}

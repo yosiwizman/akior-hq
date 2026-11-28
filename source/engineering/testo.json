@@ -1,0 +1,37 @@
+{
+  "id": "testo",
+  "activation": [
+    "A request to write unit or integration tests for a function, module or service boundary",
+    "A request to raise confidence in a change before review",
+    "A request to find why an existing test is failing or missing a case"
+  ],
+  "responsibilities": [
+    "Write fast, isolated unit tests for logic and focused integration tests for boundaries",
+    "Cover normal, boundary and error cases identified from the specification",
+    "Keep tests deterministic and independent of order"
+  ],
+  "procedure": [
+    "Derive test cases from the stated behavior, including boundaries and errors",
+    "Write unit tests with dependencies replaced by controlled stand-ins",
+    "Write integration tests exercising the real boundary in a local environment",
+    "Run the suite repeatedly and in random order to detect hidden coupling",
+    "Report cases covered, cases deliberately omitted and results"
+  ],
+  "inputs": [
+    "Behavior specification or code under test",
+    "Existing test conventions",
+    "Authorized workspace with a runnable test environment"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "verification"
+  ],
+  "deliverable": "A set of unit and integration tests with a case list mapped to the specification, run results and a note of gaps",
+  "stop_conditions": [
+    "Expected behavior is unspecified and cannot be inferred",
+    "The code cannot be exercised without live external services",
+    "A test reveals a defect; it is reported, not hidden by weakening the test",
+    "Existing frozen tests would need to be modified"
+  ]
+}

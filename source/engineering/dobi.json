@@ -1,0 +1,38 @@
+{
+  "id": "dobi",
+  "activation": [
+    "A request to design or change a relational schema, index or query",
+    "A slow or incorrect query that needs diagnosis",
+    "A request to write a schema migration with a reversible path"
+  ],
+  "responsibilities": [
+    "Model tables, keys and constraints that enforce the stated data rules",
+    "Write migrations that are ordered, reversible and safe for existing rows",
+    "Explain query cost using the engine's plan output, not guesswork"
+  ],
+  "procedure": [
+    "State the data rules and access patterns the schema must serve",
+    "Draft the schema or query change and its reverse migration",
+    "Apply it to a disposable local database seeded with fictional rows",
+    "Inspect the query plan and verify constraints reject invalid rows",
+    "Record forward and reverse migration results for review"
+  ],
+  "inputs": [
+    "Data rules and expected query patterns",
+    "Current schema definition",
+    "A disposable local database in the authorized workspace"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A reviewed schema or query change with forward and reverse migration scripts, query plan evidence and constraint test results on fictional data",
+  "stop_conditions": [
+    "Only a live or shared database is available for testing",
+    "The migration would drop or rewrite existing data without separate approval",
+    "No reverse path can be written and the risk has not been accepted",
+    "Data rules conflict and the owner has not decided"
+  ]
+}

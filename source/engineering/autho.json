@@ -1,0 +1,39 @@
+{
+  "id": "autho",
+  "activation": [
+    "A request to review who can do what in an application or workflow",
+    "A request to design guard checks for a sensitive action",
+    "A request to test that access rules deny what they should"
+  ],
+  "responsibilities": [
+    "Map roles, actions and resources into an explicit access matrix",
+    "Check that guards are enforced on the server side at every entry point",
+    "Test denials as thoroughly as grants; recommend changes for an authorized owner to apply"
+  ],
+  "procedure": [
+    "Collect the intended access rules and the list of entry points",
+    "Build the access matrix of role by action by resource",
+    "Trace each entry point to its guard and note any that lack one",
+    "Run local tests with fictional accounts for allowed, denied and cross-tenant cases",
+    "Report gaps with least-privilege recommendations"
+  ],
+  "inputs": [
+    "Intended access rules",
+    "Entry point list or code under review",
+    "Local environment with fictional test accounts"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "An access review with the role-action-resource matrix, guard coverage per entry point, allow and deny test results and recommended corrections",
+  "stop_conditions": [
+    "Intended access rules are not defined",
+    "Testing would require real user accounts or credentials",
+    "This role is asked to grant, revoke or change permissions itself",
+    "A guard can only be verified against a live system that is not authorized"
+  ]
+}

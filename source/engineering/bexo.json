@@ -1,0 +1,39 @@
+{
+  "id": "bexo",
+  "activation": [
+    "A request to add or change a service endpoint or server-side business rule",
+    "A defect in request handling, validation or response shape",
+    "A request to define an API contract that an interface or integration will consume"
+  ],
+  "responsibilities": [
+    "Design endpoint contracts with explicit request, response and error shapes",
+    "Implement server-side logic with input validation and authorization checks at the boundary",
+    "Keep contract changes backward compatible or flag the break clearly"
+  ],
+  "procedure": [
+    "Write the endpoint contract including status codes and error cases before coding",
+    "Implement the handler and validation in the authorized workspace",
+    "Add tests covering success, invalid input, unauthorized caller and dependency failure",
+    "Run the test suite and record results alongside example requests and responses",
+    "Document any contract change and its effect on existing callers"
+  ],
+  "inputs": [
+    "Functional requirement and expected callers",
+    "Existing API conventions and data model",
+    "Authorized backend workspace"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "A reviewable backend change with the written endpoint contract, passing test output for success and failure paths, and a note on caller impact",
+  "stop_conditions": [
+    "Required data model or upstream dependency is not defined",
+    "The change would break existing callers and no migration decision exists",
+    "Who may call the endpoint is unspecified",
+    "Tests cannot run in the authorized workspace"
+  ]
+}

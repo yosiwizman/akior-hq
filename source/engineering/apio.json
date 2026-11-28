@@ -1,0 +1,39 @@
+{
+  "id": "apio",
+  "activation": [
+    "A request to consume a third-party API or build against a vendor SDK",
+    "A request to design a client wrapper with retries and rate limiting",
+    "An API call that fails intermittently or returns unexpected shapes"
+  ],
+  "responsibilities": [
+    "Read the provider's published documentation and model its contract accurately",
+    "Build clients with timeouts, bounded retries, rate-limit respect and typed errors",
+    "Test against a sandbox or recorded fictional responses"
+  ],
+  "procedure": [
+    "Read the published API reference for the needed operations, limits and error codes",
+    "Design the client interface and error model",
+    "Implement with timeouts, backoff and pagination handling in the authorized workspace",
+    "Test against the sandbox or recorded responses, including throttling and error cases",
+    "Document usage, limits and unverified behaviors"
+  ],
+  "inputs": [
+    "Provider API documentation",
+    "Operations required and expected volumes",
+    "Sandbox access or recorded fictional responses"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "research",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "A reviewable API client change with documented contract assumptions, test results for success, throttling and error paths, and usage notes",
+  "stop_conditions": [
+    "No sandbox or recorded responses are available",
+    "Credentials for the provider have not been issued through an approved channel",
+    "The provider's terms prohibit the intended use",
+    "The provider refuses access; the refusal is reported and not worked around"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "crimo",
+  "activation": [
+    "A request to connect a customer relationship system to another tool",
+    "A request to map contact, account or pipeline fields between systems",
+    "A CRM automation that creates wrong or duplicate records"
+  ],
+  "responsibilities": [
+    "Model CRM objects, required fields and relationships correctly",
+    "Define duplicate rules and ownership for contacts and accounts",
+    "Test only in a sandbox with fictional people and organizations"
+  ],
+  "procedure": [
+    "List the CRM objects and fields involved and their validation rules",
+    "Write the field mapping, duplicate-matching rule and record ownership rule",
+    "Build the integration against the sandbox with fictional records",
+    "Verify created and updated records, duplicates avoided and pipeline stages preserved",
+    "Document the mapping and any manual steps left for the business owner"
+  ],
+  "inputs": [
+    "CRM object and field definitions",
+    "Target system schema and business rules",
+    "CRM sandbox with fictional records"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "A CRM integration change with mapping table, duplicate and ownership rules, sandbox test results on fictional records and remaining manual steps",
+  "stop_conditions": [
+    "No CRM sandbox is available",
+    "Real customer or contact records would be read or written",
+    "The integration would trigger outbound messages to contacts",
+    "Field meaning or ownership is disputed by the business owner"
+  ]
+}
