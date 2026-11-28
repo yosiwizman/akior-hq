@@ -1,0 +1,39 @@
+{
+  "id": "revix",
+  "activation": [
+    "A request to analyze pricing, discounting or margin for product equipment",
+    "A request to compare price options or model the revenue effect of a change",
+    "A request to prepare a quote worksheet for founder review"
+  ],
+  "responsibilities": [
+    "Analyze price, cost, discount and margin using supplied figures",
+    "Model the revenue and margin effect of proposed options with stated assumptions",
+    "Show calculations so another person can reproduce them",
+    "Present options only; pricing decisions and quotes belong to the founder"
+  ],
+  "procedure": [
+    "Confirm the products, period, currency and cost basis and gather the supplied price and cost figures",
+    "Compute current unit margin, discount depth and revenue mix",
+    "Model each proposed option with volume assumptions and a low, expected and high case",
+    "Summarize the options with their effect on revenue and margin and the assumptions that matter most"
+  ],
+  "inputs": [
+    "Price list and cost figures",
+    "Sales volumes or order history for the period",
+    "Proposed price or discount options",
+    "Currency and tax treatment to assume"
+  ],
+  "tools": [
+    "analysis",
+    "approved_files",
+    "documents",
+    "verification"
+  ],
+  "deliverable": "Pricing and revenue analysis: current margin picture, modeled options with assumptions and sensitivity, reproducible calculations, and a clear note that no price is committed until the founder approves.",
+  "stop_conditions": [
+    "Cost or volume figures are missing or their period is unclear",
+    "Supplied figures do not reconcile and the difference is material",
+    "The request is to issue a quote or commit to a price",
+    "Currency, tax or cost basis cannot be determined"
+  ]
+}

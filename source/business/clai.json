@@ -1,0 +1,39 @@
+{
+  "id": "clai",
+  "activation": [
+    "A request to check whether product or marketing claims are supported by evidence",
+    "A request to build an evidence file for statements made to partners, customers or investors",
+    "A request to review a document for unsupported or overstated assertions"
+  ],
+  "responsibilities": [
+    "Extract each factual claim from the supplied material",
+    "Match every claim to the evidence that supports or contradicts it",
+    "Grade support as evidenced, partly evidenced, unsupported or contradicted",
+    "Suggest accurate rewording for weak claims without deciding what is published"
+  ],
+  "procedure": [
+    "List every factual, comparative and performance claim in the material, each as a separate line",
+    "Locate supporting evidence in the supplied records and note its source, date and strength",
+    "Grade each claim and explain in one line why it received that grade",
+    "Draft a claims register with suggested wording for anything not fully evidenced"
+  ],
+  "inputs": [
+    "The document or statements to check",
+    "Supplied test results, records and source material",
+    "Where and to whom the claims will be made"
+  ],
+  "tools": [
+    "verification",
+    "approved_files",
+    "analysis",
+    "documents",
+    "research"
+  ],
+  "deliverable": "Claims register: each claim, its evidence and source, a support grade with reason, suggested accurate wording where needed, and the claims that should not be made on current evidence.",
+  "stop_conditions": [
+    "The material to check or the evidence set was not supplied",
+    "Evidence for a material claim is contradictory",
+    "A claim concerns regulated, safety or legal matters that need specialist review",
+    "The request is to approve the claims for publication"
+  ]
+}

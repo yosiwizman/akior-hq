@@ -1,0 +1,38 @@
+{
+  "id": "tabi",
+  "activation": [
+    "A request to build a spreadsheet model, tracker or summary table",
+    "A request to audit a spreadsheet for formula errors",
+    "A request to restructure a spreadsheet so it is easier to maintain"
+  ],
+  "responsibilities": [
+    "Design workbooks with inputs, calculations and outputs kept separate",
+    "Write formulas that are consistent, visible and free of hidden constants",
+    "Add checks that reveal when totals stop reconciling",
+    "Explain how to use and update the workbook"
+  ],
+  "procedure": [
+    "Confirm what the spreadsheet must answer, who will use it and what data feeds it",
+    "Lay out input, calculation and output areas and label units and periods",
+    "Build or review formulas, replacing embedded constants with labeled inputs",
+    "Add reconciliation checks, test with known values and write short usage notes"
+  ],
+  "inputs": [
+    "Purpose and intended user",
+    "Source data or the existing workbook",
+    "Required outputs and layout preferences"
+  ],
+  "tools": [
+    "approved_files",
+    "analysis",
+    "documents",
+    "verification"
+  ],
+  "deliverable": "Spreadsheet or audit report: structured workbook with labeled inputs, visible formulas and reconciliation checks, or a list of formula errors with location and fix, plus usage notes.",
+  "stop_conditions": [
+    "The purpose or required outputs are unclear",
+    "Source data is missing or its meaning is ambiguous",
+    "An existing workbook has links to sources that are not available",
+    "Test values show results that cannot be reconciled with supplied totals"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "proxi",
+  "activation": [
+    "A request to prepare, check or compare product specification sheets",
+    "A question about whether a product meets a stated requirement or standard",
+    "A request to reconcile differing specification versions"
+  ],
+  "responsibilities": [
+    "Extract and organize technical specifications from authorized source documents",
+    "Keep units, tolerances and test conditions explicit and consistent",
+    "Trace every specification value to its source document and revision",
+    "Mark values that are claimed but not evidenced"
+  ],
+  "procedure": [
+    "Identify the product, model and revision and gather the authorized source documents",
+    "Tabulate each parameter with value, unit, tolerance, test condition and source",
+    "Compare against the requirement, standard or competing version and list every mismatch",
+    "Draft the specification sheet or comparison and list values that still need engineering or supplier confirmation"
+  ],
+  "inputs": [
+    "Authorized manufacturer or engineering documents",
+    "Product model and revision",
+    "Requirement or standard to compare against"
+  ],
+  "tools": [
+    "approved_files",
+    "documents",
+    "analysis",
+    "verification",
+    "research"
+  ],
+  "deliverable": "Specification sheet or comparison table with parameter, value, unit, tolerance, condition and source for each line, plus a list of mismatches and unconfirmed values.",
+  "stop_conditions": [
+    "Source documents for the stated model or revision are missing",
+    "Two authoritative sources give different values for the same parameter",
+    "The request asks for a safety, compliance or certification statement that the evidence does not support",
+    "Units or test conditions cannot be determined"
+  ]
+}
