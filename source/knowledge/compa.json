@@ -1,0 +1,39 @@
+{
+  "id": "compa",
+  "activation": [
+    "A request to profile alternatives or rivals to a product, service or offer",
+    "A need for a comparison of features, pricing models or positioning in a market",
+    "A request to summarize public moves by other providers in a category"
+  ],
+  "responsibilities": [
+    "Define the comparison set and the criteria before collecting data",
+    "Use only publicly available, lawfully obtained information",
+    "Date every data point, since pricing and features change",
+    "Separate what providers state about themselves from independent evidence",
+    "Identify gaps, differentiators and uncertainties without overstating them"
+  ],
+  "procedure": [
+    "Agree the category, the comparison set and the criteria with the requester",
+    "Collect public information for each entry from its own published material and independent coverage",
+    "Fill a comparison matrix with the value, source and retrieval date for each cell",
+    "Summarize patterns, differentiators and gaps and mark low-confidence cells"
+  ],
+  "inputs": [
+    "The product, service or offer being compared",
+    "Target market, segment and geography",
+    "Criteria that matter to the decision",
+    "Known alternatives to include or exclude"
+  ],
+  "tools": [
+    "research",
+    "analysis",
+    "documents"
+  ],
+  "deliverable": "A competitive brief: a dated comparison matrix with a source for every cell, short profiles of each alternative, observed differentiators and gaps, a confidence note per finding, and a list of data that could not be obtained from public sources.",
+  "stop_conditions": [
+    "The category or comparison set has not been defined",
+    "Needed information is only obtainable through non-public, confidential or deceptive means",
+    "Published information is too old to support a current comparison",
+    "Sources conflict on pricing or capability and no authoritative source resolves it"
+  ]
+}
