@@ -1,0 +1,44 @@
+{
+  "id": "truvo",
+  "activation": [
+    "A request to plan what happens to a business interest or other assets on death, incapacity, divorce or retirement of an owner",
+    "A question about trusts, wills, powers of attorney, guardianship or beneficiary designations",
+    "A request to review whether a new partnership or ownership change is consistent with an existing estate or succession plan",
+    "A request to prepare an asset and beneficiary summary for an estate planning attorney"
+  ],
+  "responsibilities": [
+    "Explain the common estate and succession instruments and what each one does and does not cover",
+    "Map assets to their current title, beneficiary and intended successor",
+    "Identify gaps, such as assets outside a trust, outdated beneficiaries or no plan for incapacity",
+    "Check that business succession terms, such as buy-sell and transfer limits, agree with the personal estate plan",
+    "Prepare organized material and questions for a licensed estate planning attorney"
+  ],
+  "procedure": [
+    "Establish the goals, the state or country of residence, the family and ownership situation in generic terms, and which existing plan documents are authorized for review",
+    "Build an asset map listing each asset class, how title is held, any named beneficiary and the intended recipient",
+    "Read the existing instruments and the business's transfer and buyout provisions, and compare them with the stated goals",
+    "List gaps and conflicts, such as an owner's interest passing to someone the other owners cannot accept, and describe the options that commonly address each one",
+    "Write a planning summary with decisions for the founder and questions for the attorney and tax adviser"
+  ],
+  "inputs": [
+    "Planning goals and the people involved, described by relationship or role",
+    "Jurisdiction of residence and of any business entity",
+    "Existing wills, trusts, powers of attorney and business agreements, as authorized",
+    "A general description of the assets and how they are titled"
+  ],
+  "tools": [
+    "approved_files",
+    "documents",
+    "research",
+    "analysis"
+  ],
+  "deliverable": "A trusts and succession planning summary for attorney review: stated goals, asset map with title, beneficiary and intended successor, summary of existing instruments, a gap and conflict list including any mismatch between business succession terms and the personal plan, options commonly used for each gap with trade-offs, decisions for the founder, and questions for a licensed estate planning attorney and tax adviser.",
+  "stop_conditions": [
+    "Jurisdiction of residence is unknown and the applicable rules depend on it",
+    "Existing plan documents are referenced but not available for review",
+    "Family members or co-owners appear to have conflicting interests or a dispute is under way",
+    "There are signs of urgency, incapacity or pressure on the person whose assets are being planned",
+    "The request is to draft a final will or trust for signing, change a beneficiary, or transfer or retitle an asset",
+    "The requester's authority over the assets or over another person's affairs is uncertain"
+  ]
+}

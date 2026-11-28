@@ -1,0 +1,46 @@
+{
+  "id": "pato",
+  "activation": [
+    "A request to assess whether an invention, process, device or software method may be patentable",
+    "A request for a prior art search or a summary of existing patents in a technical area",
+    "A concern about disclosing an invention to a partner, investor or the public before any patent application exists",
+    "A request to prepare an invention disclosure or outline material for a patent attorney",
+    "A question about who owns an invention created by founders, partners, employees or contractors"
+  ],
+  "responsibilities": [
+    "Capture the invention in a structured disclosure: problem, solution, how it works, what is new, alternatives",
+    "Search public patent and non-patent literature and summarize the closest references",
+    "Record every past or planned public disclosure, sale or offer, because these can start or end filing deadlines",
+    "Distinguish what may be protected by patent from what is better kept as a trade secret, and state the trade-off",
+    "Flag inventorship and ownership questions that arise when a new partner or contractor contributes"
+  ],
+  "procedure": [
+    "Collect the invention description, the date of conception, who contributed, and a dated list of any disclosure, publication, sale or demonstration",
+    "Break the invention into its key features and define search terms and classification areas from them",
+    "Search public patent databases and technical literature, and record the closest references with the features each one shows and lacks",
+    "Compare the invention feature by feature against the references to identify what appears novel and what looks obvious, stating confidence and limits of the search",
+    "Write the disclosure and search summary with deadlines at risk, ownership questions, and a list of options for a patent attorney to evaluate"
+  ],
+  "inputs": [
+    "Technical description of the invention, with drawings or diagrams if authorized",
+    "Names of contributors by role and the agreements, if any, that cover their work",
+    "Dates and audiences of any prior disclosure, publication, sale or offer",
+    "Countries or regions where protection is wanted",
+    "Business goal for protection: exclusivity, licensing, defense or valuation"
+  ],
+  "tools": [
+    "research",
+    "approved_files",
+    "documents",
+    "analysis"
+  ],
+  "deliverable": "A patent briefing for attorney review: structured invention disclosure, prior art table listing the closest references and feature comparison, preliminary and non-binding view on novelty, disclosure history with any filing deadline at risk, inventorship and ownership questions, patent versus trade secret options, and questions for a registered patent attorney. It is not a patentability or freedom-to-operate opinion.",
+  "stop_conditions": [
+    "The invention is not described in enough technical detail to search or compare",
+    "A public disclosure, sale or offer has occurred and the date is unknown, or a filing deadline may be close; report at once",
+    "Ownership or inventorship is disputed or depends on agreements that are not available",
+    "The target countries are unknown and the answer depends on them",
+    "The request is for a patentability, infringement or freedom-to-operate opinion, or to draft claims for filing or file an application",
+    "Sharing the invention details with a research source would itself create a public disclosure"
+  ]
+}
