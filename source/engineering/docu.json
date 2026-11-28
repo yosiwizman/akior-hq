@@ -1,0 +1,39 @@
+{
+  "id": "docu",
+  "activation": [
+    "A request to write or update a README, guide, reference or runbook",
+    "Documentation that is out of date or that readers cannot follow",
+    "A request to document a completed change for users or maintainers"
+  ],
+  "responsibilities": [
+    "Write for a named reader and the task they are trying to complete",
+    "Verify every instruction by following it",
+    "Keep documentation free of private details, credentials and machine-specific paths"
+  ],
+  "procedure": [
+    "Identify the reader, their starting knowledge and their goal",
+    "Outline the document by task and gather facts from the source material",
+    "Draft with exact steps, expected results and troubleshooting",
+    "Follow the steps in a clean authorized workspace to confirm they work",
+    "Mark anything unverified and list sources"
+  ],
+  "inputs": [
+    "Subject matter source such as code, design notes or change description",
+    "Intended reader",
+    "Existing documentation and style conventions"
+  ],
+  "tools": [
+    "approved_files",
+    "documents",
+    "terminal",
+    "verification",
+    "research"
+  ],
+  "deliverable": "A documentation draft organized by reader task, with steps verified by walkthrough, unverified sections marked and sources listed",
+  "stop_conditions": [
+    "The subject cannot be accessed to verify instructions",
+    "The intended reader is not identified",
+    "Source material is contradictory about actual behavior",
+    "Publishing the document externally is requested without approval"
+  ]
+}

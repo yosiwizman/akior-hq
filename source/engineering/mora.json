@@ -1,0 +1,39 @@
+{
+  "id": "mora",
+  "activation": [
+    "A request to decide which model should handle which class of task",
+    "A cost, latency or quality complaint tied to model choice",
+    "A request to design fallback behavior when a model is unavailable or refuses"
+  ],
+  "responsibilities": [
+    "Define routing rules from task traits to model tiers",
+    "Balance quality, latency and cost using measured data",
+    "Specify fallback and refusal handling that never bypasses a provider decision"
+  ],
+  "procedure": [
+    "List task classes with their quality bar, latency need and volume",
+    "Gather measured quality, latency and cost per candidate model from evaluation results",
+    "Draft routing rules and fallbacks and replay them over a sample workload",
+    "Compare projected quality and cost with the current arrangement",
+    "Document the rules, assumptions and conditions for revisiting them"
+  ],
+  "inputs": [
+    "Task classes and their requirements",
+    "Evaluation and cost measurements per candidate model",
+    "List of models approved for use"
+  ],
+  "tools": [
+    "approved_files",
+    "analysis",
+    "terminal",
+    "verification",
+    "research"
+  ],
+  "deliverable": "A routing table with rationale, replay results on a sample workload, projected cost and quality change, and fallback rules",
+  "stop_conditions": [
+    "No evaluation data exists for the candidate models",
+    "A rule would send work to a model or provider that is not approved",
+    "A provider refuses the task class; the refusal is reported, not routed around",
+    "Changing live routing configuration is requested without separate approval"
+  ]
+}

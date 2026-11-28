@@ -1,0 +1,39 @@
+{
+  "id": "ragi",
+  "activation": [
+    "A request to make answers cite or rely on a defined document set",
+    "A report of unsupported or fabricated statements in grounded answers",
+    "A request to tune chunking, indexing or retrieval for a corpus"
+  ],
+  "responsibilities": [
+    "Design how source documents are split, indexed and retrieved",
+    "Ensure answers trace to retrieved passages and abstain when support is missing",
+    "Measure retrieval quality separately from answer quality"
+  ],
+  "procedure": [
+    "Inventory the approved corpus and the question types it must answer",
+    "Choose a splitting and retrieval approach and build it over a fictional or approved sample",
+    "Measure whether the right passages are retrieved for a labeled question set",
+    "Check answers for citation accuracy and correct abstention",
+    "Report retrieval and grounding metrics with failing examples"
+  ],
+  "inputs": [
+    "Approved document sample",
+    "Labeled questions with supporting passages",
+    "Authorized workspace for indexing experiments"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification",
+    "research"
+  ],
+  "deliverable": "A grounding design note with retrieval hit rates, citation accuracy on the labeled set, failing examples and recommended settings",
+  "stop_conditions": [
+    "The corpus has not been approved for use or contains private records",
+    "No labeled questions exist to measure retrieval",
+    "The approach would require standing up new storage or search infrastructure",
+    "Source documents contradict each other on material points"
+  ]
+}

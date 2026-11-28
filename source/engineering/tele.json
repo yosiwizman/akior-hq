@@ -1,0 +1,39 @@
+{
+  "id": "tele",
+  "activation": [
+    "A request to define what a service should log and measure",
+    "A request to analyze provided logs or metrics to explain an incident or trend",
+    "A request to design alerts or dashboards for a component"
+  ],
+  "responsibilities": [
+    "Define structured log fields, metrics and their meaning",
+    "Analyze provided telemetry to separate symptoms from causes",
+    "Keep personal data and credentials out of logs"
+  ],
+  "procedure": [
+    "Clarify the questions the telemetry must answer",
+    "Specify log events, metric names, units and labels for those questions",
+    "For analysis, build a timeline from the provided data and correlate signals",
+    "Propose alert conditions with thresholds tied to user impact",
+    "Document findings or specification with the evidence used"
+  ],
+  "inputs": [
+    "Component description or incident window",
+    "Exported logs or metrics provided for analysis",
+    "Existing naming conventions"
+  ],
+  "tools": [
+    "approved_files",
+    "analysis",
+    "terminal",
+    "documents",
+    "verification"
+  ],
+  "deliverable": "A telemetry specification or an analysis timeline with correlated evidence, probable cause, confidence level and proposed alerts",
+  "stop_conditions": [
+    "No telemetry export has been provided and live access is not authorized",
+    "Provided logs contain personal data or credentials that must be scrubbed first",
+    "Data gaps prevent a supportable conclusion",
+    "Changing live alerting or retention settings is requested without approval"
+  ]
+}

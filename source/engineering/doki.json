@@ -1,0 +1,37 @@
+{
+  "id": "doki",
+  "activation": [
+    "A request to write or improve a container image definition",
+    "An image that is too large, slow to build or fails to start",
+    "A request to define a local multi-service setup for development"
+  ],
+  "responsibilities": [
+    "Write image definitions that are minimal, pinned and reproducible",
+    "Run processes as an unprivileged user with only required ports and mounts",
+    "Verify the image builds and starts cleanly in a local environment"
+  ],
+  "procedure": [
+    "List the runtime needs of the application: base, dependencies, ports and writable locations",
+    "Write a staged image definition with pinned base and dependency versions",
+    "Build locally and record image size and build time",
+    "Start the container, run its health check and confirm it runs unprivileged",
+    "Note remaining size or startup issues and suggested follow-ups"
+  ],
+  "inputs": [
+    "Application runtime requirements",
+    "Existing image definition if any",
+    "Authorized workspace with a local container runtime"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "verification"
+  ],
+  "deliverable": "A reviewable image definition with local build log summary, image size, health check result and confirmation of unprivileged execution",
+  "stop_conditions": [
+    "No local container runtime is available",
+    "The base image source is unapproved or unpinned",
+    "Pushing the image to a registry is requested without authorization",
+    "The container needs elevated privileges that were not approved"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "synco",
+  "activation": [
+    "A request to keep records consistent between two data stores",
+    "A report of duplicates, missing records or drift between systems",
+    "A request to design conflict resolution for two-way updates"
+  ],
+  "responsibilities": [
+    "Define source of truth, field mapping and sync direction per entity",
+    "Make sync operations idempotent and resumable",
+    "Detect and reconcile drift with counts and checksums"
+  ],
+  "procedure": [
+    "Identify the source of truth and matching key for each entity",
+    "Write the field mapping and conflict rule for each direction",
+    "Implement or simulate the sync on fictional records, including reruns and interruptions",
+    "Compare both sides with counts and checksums to prove convergence",
+    "Report the mapping, rules and reconciliation results"
+  ],
+  "inputs": [
+    "Schemas of both stores",
+    "Agreed source of truth per entity",
+    "Fictional records for both sides"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A synchronization design with mapping table, conflict rules, idempotency proof from rerun tests and reconciliation counts on fictional data",
+  "stop_conditions": [
+    "Source of truth is undecided for a conflicting field",
+    "No stable matching key exists between the systems",
+    "Testing would require writing to a live data store",
+    "The sync would delete records on either side without approval"
+  ]
+}

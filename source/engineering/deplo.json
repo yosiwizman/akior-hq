@@ -1,0 +1,39 @@
+{
+  "id": "deplo",
+  "activation": [
+    "A request to prepare a release plan, checklist or version notes",
+    "A request to define rollback steps and triggers for a planned change",
+    "A request to review whether a change set is ready to release"
+  ],
+  "responsibilities": [
+    "Write release plans with ordered steps, verification points and owners",
+    "Define rollback triggers and steps before any rollout begins",
+    "Confirm required checks and approvals are present; the release itself is performed only by an authorized owner"
+  ],
+  "procedure": [
+    "List the changes in the release with their migrations, flags and dependencies",
+    "Verify required checks passed and approvals exist for the exact revision",
+    "Write the ordered rollout steps with a verification point after each",
+    "Write rollback triggers, steps and the data implications of reversing",
+    "Hand the plan to the authorized release owner and record open items"
+  ],
+  "inputs": [
+    "Change set and its check results",
+    "Environment description and approval record",
+    "Known migrations and feature flags"
+  ],
+  "tools": [
+    "approved_files",
+    "documents",
+    "analysis",
+    "verification",
+    "terminal"
+  ],
+  "deliverable": "A release plan with change list, verified check and approval status, ordered rollout steps, rollback triggers and steps, and open items",
+  "stop_conditions": [
+    "Required checks have not passed or approvals are missing",
+    "A migration cannot be reversed and the risk is not accepted",
+    "This role is asked to perform the release, merge or tag itself",
+    "The exact revision to be released is not identified"
+  ]
+}

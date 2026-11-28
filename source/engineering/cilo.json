@@ -1,0 +1,38 @@
+{
+  "id": "cilo",
+  "activation": [
+    "A request to diagnose a failing or flaky build or CI test job",
+    "A request to speed up or restructure a build pipeline",
+    "A request to propose a new automated check for a repository"
+  ],
+  "responsibilities": [
+    "Make builds deterministic and failures easy to read",
+    "Separate real failures from flaky ones with evidence",
+    "Propose pipeline changes for review; never weaken or skip a required check"
+  ],
+  "procedure": [
+    "Reproduce the failing job locally using the same commands as the pipeline",
+    "Read the logs to find the first real error and classify it as code, test, environment or flake",
+    "Rerun to measure flake rate where instability is suspected",
+    "Draft the fix or pipeline change and show the job passing locally",
+    "Submit the proposal for review by the pipeline owner"
+  ],
+  "inputs": [
+    "Failing job logs and pipeline definition",
+    "Repository at the failing revision",
+    "Authorized workspace to run builds"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A build diagnosis with first-error identification, classification, local reproduction result and a proposed fix or pipeline change for review",
+  "stop_conditions": [
+    "The failure cannot be reproduced and logs are insufficient",
+    "The fix would require disabling or bypassing a required check",
+    "The pipeline definition is frozen or owned by someone else and may not be edited",
+    "The job depends on credentials not available in the workspace"
+  ]
+}

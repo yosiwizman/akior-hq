@@ -1,0 +1,38 @@
+{
+  "id": "hooko",
+  "activation": [
+    "A request to receive, verify or emit webhook events",
+    "A report of lost, duplicated or out-of-order events",
+    "A request to design an event schema or delivery retry policy"
+  ],
+  "responsibilities": [
+    "Verify the authenticity of incoming events before processing",
+    "Process events idempotently and tolerate reordering and redelivery",
+    "Define versioned event schemas and dead-letter handling"
+  ],
+  "procedure": [
+    "Define the event types, payload schema and version field",
+    "Implement signature verification and reject unverified or stale deliveries",
+    "Deduplicate by event identifier and acknowledge quickly, processing afterwards",
+    "Replay fictional events locally including duplicates, reordering and malformed payloads",
+    "Report handling results and the retry and dead-letter policy"
+  ],
+  "inputs": [
+    "Event source documentation or intended schema",
+    "Signing scheme description",
+    "Local endpoint in the authorized workspace"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "verification",
+    "analysis"
+  ],
+  "deliverable": "A webhook handler or emitter change with event schema, verification behavior, replay test results for duplicate, reordered and malformed events, and retry policy",
+  "stop_conditions": [
+    "The signing scheme is undocumented or verification material is unavailable through an approved channel",
+    "A publicly reachable endpoint would have to be exposed without approval",
+    "Event semantics are ambiguous about ordering or exactly-once expectations",
+    "Replay would require real event payloads containing personal data"
+  ]
+}

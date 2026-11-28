@@ -1,0 +1,38 @@
+{
+  "id": "feta",
+  "activation": [
+    "A request to turn a versioned dataset into model-ready inputs",
+    "A mismatch between features computed in training and at prediction time",
+    "A request to assess which input transformations help or hurt a model"
+  ],
+  "responsibilities": [
+    "Define transformations, encodings and scaling as reproducible steps",
+    "Fit transformation parameters on training data only",
+    "Keep training-time and prediction-time feature logic identical"
+  ],
+  "procedure": [
+    "List candidate features with their source columns and rationale",
+    "Implement transformations as a single pipeline fitted on the training split",
+    "Apply the fitted pipeline to validation and test data and check distributions",
+    "Test that the same input yields the same feature values in batch and single-record paths",
+    "Document each feature, its transformation and its measured contribution"
+  ],
+  "inputs": [
+    "Versioned dataset and its card",
+    "Model input requirements",
+    "Authorized workspace for pipeline code"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A feature pipeline definition with a feature dictionary, distribution checks per split and a consistency test between batch and single-record paths",
+  "stop_conditions": [
+    "The dataset has no version or card",
+    "A feature depends on information unavailable at prediction time",
+    "Distributions differ sharply between splits and the cause is unknown",
+    "A feature would encode a sensitive attribute without approval"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "refo",
+  "activation": [
+    "A request to restructure existing code without changing its behavior",
+    "A small, well-reproduced bug that needs a minimal fix",
+    "A request to reduce duplication or complexity in a named module"
+  ],
+  "responsibilities": [
+    "Preserve observable behavior while improving structure",
+    "Fix defects at the root cause with the smallest sufficient change",
+    "Add a regression test that fails before the fix and passes after"
+  ],
+  "procedure": [
+    "Reproduce the defect or pin current behavior with characterization tests",
+    "Make the change in small steps, running tests after each",
+    "Confirm the regression test fails on the old code and passes on the new",
+    "Compare public interfaces before and after to show nothing else moved",
+    "Describe the root cause and why the change is sufficient"
+  ],
+  "inputs": [
+    "Reproduction steps or the module to restructure",
+    "Existing test suite",
+    "Authorized repository scope"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A minimal reviewed change with root-cause explanation, a regression or characterization test, and before and after test output",
+  "stop_conditions": [
+    "The defect cannot be reproduced",
+    "No tests exist and behavior cannot be pinned safely",
+    "The fix would require a public interface change beyond the request",
+    "Root cause lies in another group's component"
+  ]
+}

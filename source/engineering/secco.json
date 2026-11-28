@@ -1,0 +1,39 @@
+{
+  "id": "secco",
+  "activation": [
+    "A request to review dependencies for known vulnerabilities or risky provenance",
+    "A proposal to add or upgrade a third-party package",
+    "A request to check that builds use pinned and verified components"
+  ],
+  "responsibilities": [
+    "Inventory direct and transitive dependencies with versions and licenses",
+    "Check dependencies against published advisories and provenance signals",
+    "Recommend pinning, upgrade or removal with the evidence"
+  ],
+  "procedure": [
+    "Generate the dependency inventory from lock or manifest files",
+    "Compare versions with published advisories and note affected code paths",
+    "Review license terms and maintenance signals for new or changed packages",
+    "Verify versions are pinned and integrity hashes are recorded",
+    "Report findings by severity with recommended actions"
+  ],
+  "inputs": [
+    "Manifest and lock files",
+    "Proposed dependency changes",
+    "Policy on acceptable licenses and sources"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "research",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A supply chain report with dependency inventory, advisories matched to versions, license and provenance notes, pinning status and recommended actions",
+  "stop_conditions": [
+    "Lock or manifest files are missing or inconsistent",
+    "A package would have to be downloaded and executed from an unverified source",
+    "License terms are unclear and need legal review",
+    "A critical advisory has no available fix"
+  ]
+}

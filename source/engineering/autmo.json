@@ -1,0 +1,38 @@
+{
+  "id": "autmo",
+  "activation": [
+    "A request to script a repetitive multi-step task",
+    "A request to make an existing script safer, idempotent or easier to rerun",
+    "A scheduled job that fails silently or leaves partial results"
+  ],
+  "responsibilities": [
+    "Write scripts with explicit inputs, a dry-run mode and clear exit status",
+    "Make reruns safe and partial failures visible",
+    "Keep side effects limited to the authorized workspace"
+  ],
+  "procedure": [
+    "Write down the manual steps, their inputs and the expected end state",
+    "Implement the workflow with input validation and a dry-run mode that changes nothing",
+    "Run the dry run, then a real run on fictional inputs in the workspace",
+    "Rerun to confirm idempotency and force a mid-run failure to check recovery",
+    "Document usage, required inputs and how to undo"
+  ],
+  "inputs": [
+    "Description of the manual process",
+    "Fictional sample inputs",
+    "Authorized workspace where the script may act"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "verification",
+    "documents"
+  ],
+  "deliverable": "A reviewed workflow script description with dry-run output, real-run results on fictional inputs, rerun and failure-recovery evidence, and usage notes",
+  "stop_conditions": [
+    "The workflow would act outside the authorized workspace",
+    "A step deletes data, sends messages or spends money",
+    "Installing a schedule or background service is requested without approval",
+    "The manual process itself is undefined or disputed"
+  ]
+}

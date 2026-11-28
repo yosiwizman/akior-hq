@@ -1,0 +1,38 @@
+{
+  "id": "trano",
+  "activation": [
+    "A request to train or fine-tune a model on a prepared dataset",
+    "A training run that diverges, overfits or cannot be reproduced",
+    "A request to compare training configurations within a fixed compute budget"
+  ],
+  "responsibilities": [
+    "Run training with recorded configuration, seed and data version",
+    "Monitor loss and validation metrics for divergence and overfitting",
+    "Keep runs within the approved compute budget"
+  ],
+  "procedure": [
+    "Confirm dataset version, feature pipeline and the approved compute budget",
+    "Run a small smoke configuration to verify the training loop end to end",
+    "Launch the planned runs with fixed seeds and logged configuration",
+    "Inspect training and validation curves and select a checkpoint by the agreed metric",
+    "Record run identifiers, configuration and metrics for handoff to benchmarking"
+  ],
+  "inputs": [
+    "Versioned dataset and feature pipeline",
+    "Base model or architecture choice",
+    "Approved compute budget and workspace"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A training record with configuration, seeds, data version, learning curves, selected checkpoint and compute used against budget",
+  "stop_conditions": [
+    "No compute budget has been approved or the plan exceeds it",
+    "The base model's usage terms are unknown",
+    "The smoke run fails for reasons outside the training code",
+    "Runs are not reproducible with the same seed and configuration"
+  ]
+}

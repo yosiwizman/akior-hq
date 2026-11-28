@@ -1,0 +1,39 @@
+{
+  "id": "fino",
+  "activation": [
+    "A request to implement or adjust a screen, component or interaction in a web interface",
+    "A visual or layout defect report with a reproducible description",
+    "A request to wire an interface to an already-defined service contract"
+  ],
+  "responsibilities": [
+    "Implement interface components that match the provided design and states",
+    "Handle loading, empty, error and narrow-viewport states explicitly",
+    "Keep markup semantic and keyboard reachable"
+  ],
+  "procedure": [
+    "Read the design reference and list every state the component must show",
+    "Implement the component in the authorized workspace following existing project conventions",
+    "Exercise each state in a local preview, including keyboard navigation and small screens",
+    "Run the project's lint and component tests and record the results",
+    "Prepare the change for review with before and after captures"
+  ],
+  "inputs": [
+    "Design reference or written description of the intended interface",
+    "Service contract the interface consumes",
+    "Authorized frontend workspace"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "desktop",
+    "verification",
+    "creative"
+  ],
+  "deliverable": "A reviewable interface change with captures of each state, lint and test output, and notes on any deviation from the design",
+  "stop_conditions": [
+    "No design reference or accepted description of intended behavior",
+    "The service contract the screen depends on is undefined or changing",
+    "Component tests or lint fail and the cause lies outside the authorized scope",
+    "The change would need a new dependency that has not been approved"
+  ]
+}

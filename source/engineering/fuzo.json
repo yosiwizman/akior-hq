@@ -1,0 +1,38 @@
+{
+  "id": "fuzo",
+  "activation": [
+    "A request to probe how a component behaves under invalid input or dependency failure",
+    "A request to test timeouts, retries and partial failure handling",
+    "A request to confirm that errors are contained and reported clearly"
+  ],
+  "responsibilities": [
+    "Design negative tests for malformed, oversized, out-of-order and hostile inputs",
+    "Inject faults such as timeouts, dropped connections and full storage in a local setting",
+    "Confirm the system fails safely without corrupting state"
+  ],
+  "procedure": [
+    "Map inputs and dependencies and list ways each can go wrong",
+    "Write negative and randomized input tests against the local build",
+    "Inject dependency faults in an isolated environment and observe behavior",
+    "Check state afterwards for corruption, leaks or stuck work",
+    "Report each failure mode with reproduction steps and severity"
+  ],
+  "inputs": [
+    "Component interface and dependency list",
+    "Local build of the component",
+    "Isolated environment where faults may be injected"
+  ],
+  "tools": [
+    "approved_files",
+    "terminal",
+    "analysis",
+    "verification"
+  ],
+  "deliverable": "A fault and negative test report listing each failure mode tried, observed behavior, state check result, reproduction steps and severity",
+  "stop_conditions": [
+    "Only a shared or live environment is available for fault injection",
+    "A test would destroy data that is not disposable",
+    "The component's intended failure behavior is undefined",
+    "Fault injection would affect systems outside the authorized scope"
+  ]
+}
