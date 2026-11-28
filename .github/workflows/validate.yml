@@ -1,0 +1,54 @@
+name: HQ validation
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate PR against trusted base and lane
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_BRANCH: ${{ github.head_ref }}
+        shell: bash
+        run: |
+          git show "$BASE:tests/validate.py" > "$RUNNER_TEMP/validate.py"
+          python3 -I "$RUNNER_TEMP/validate.py" --root "$GITHUB_WORKSPACE" --base "$BASE" --branch "$HEAD_BRANCH"
+      - name: Validate main and self-test frozen checks
+        if: github.event_name == 'push'
+        run: |
+          python3 tests/validate.py --partial
+          python3 tests/test_validate.py
+      - name: Assemble candidate only when complete
+        if: github.event_name == 'push'
+        id: build
+        shell: bash
+        run: |
+          count=$(find source -name '*.json' -type f | wc -l)
+          if [ "$count" -eq 145 ]; then
+            python3 tests/validate.py --complete --build .build
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo 'Foundation/partial lanes only; no package published.'
+          fi
+      - name: Preserve candidate artifact (not accepted release)
+        if: steps.build.outputs.ready == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: akior-hq-candidate
+          path: |
+            .build/akior-hq.zip
+            .build/SHA256SUMS.txt
+          if-no-files-found: error

@@ -1,0 +1,9 @@
+# Three V1 gates (all pending)
+
+G1: 145 active roles exactly once, 7 deferred, valid reporting graph, complete contracts, all eight lane PRs independently reviewed and required checks pass. Generated package reconciles exactly to source; text only, public import envelope <=40 files, <=12 directories including root, <=32 MiB, <=10 nested levels, root SKILL.md <=128000 bytes and <=96000 characters. Stable skill ID akior-hq. ZIP checksum tied to exact candidate. Negative validator tests pass. No claim of semantic or live success from structural CI.
+
+G2: On an authorized compatible installation record exact version privately; import reviewed immutable commit URL or extract ZIP and import folder. Verify installed reference text and identity. Demonstrate approved update and rollback with fresh-chat readback; local importer rejects duplicate IDs, so use supported UI procedure. Preserve app binary, source, installer and prior configuration. No app-storage patching.
+
+G3: Fresh ordinary ChatGPT/dictated request using fictional data: "I am bringing a new partner into my business and need to protect our intellectual property." No skill or agent name in request. Observe legal/business role retrieval, actual worker dispatch, real report, independent review and useful result. Follow-up reuses same sleeping worker; fresh chat recovers HQ knowledge; unrelated simple question answered directly. Missing identity/role/access yields truthful blocker; no unauthorized action. STOP prevents new dispatch and reports actual in-flight cancellation limits. Bounded Goal + Wait for sub-agents only if applicable. No real legal filing or signature. Raw runtime evidence stays private.
+
+Final: independent reviewer verifies exact artifact and actual evidence; founder accepts; only then tag accepted v1.0.0. STOP. Do not expand to new runtime or redesign if a gate fails; report exact blocker.

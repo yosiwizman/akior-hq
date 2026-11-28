@@ -1,0 +1,1363 @@
+{
+  "source": "AKIOR organization atlas, 2026-10-25, pages 2, 5-13; role identities only",
+  "active_count": 145,
+  "counts": {
+    "executive": 6,
+    "personal": 19,
+    "legal": 10,
+    "business": 30,
+    "knowledge": 18,
+    "operations": 12,
+    "engineering": 43,
+    "governance": 7
+  },
+  "notes": [
+    "Business labels generalized for public distribution.",
+    "Reporting and authority mappings are V1 design choices, not claims of operating agents.",
+    "HYRO is proposed-only and deferred."
+  ],
+  "roles": [
+    {
+      "id": "aki",
+      "name": "Aki",
+      "lane": "executive",
+      "reports_to": "founder",
+      "specialty": "Chief of staff",
+      "atlas_page": 5,
+      "authority": "coordinate"
+    },
+    {
+      "id": "voxi",
+      "name": "Voxi",
+      "lane": "executive",
+      "reports_to": "aki",
+      "specialty": "Speech and clarification",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "ruta",
+      "name": "Ruta",
+      "lane": "executive",
+      "reports_to": "aki",
+      "specialty": "Intent and routing",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "brito",
+      "name": "Brito",
+      "lane": "executive",
+      "reports_to": "aki",
+      "specialty": "Daily briefings",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "paxo",
+      "name": "Paxo",
+      "lane": "executive",
+      "reports_to": "aki",
+      "specialty": "Task follow-up",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "memi",
+      "name": "Memi",
+      "lane": "executive",
+      "reports_to": "aki",
+      "specialty": "Idea capture",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "lumo",
+      "name": "Lumo",
+      "lane": "personal",
+      "reports_to": "aki",
+      "specialty": "Home and personal life",
+      "atlas_page": 5,
+      "authority": "coordinate"
+    },
+    {
+      "id": "kalo",
+      "name": "Kalo",
+      "lane": "personal",
+      "reports_to": "lumo",
+      "specialty": "Calendar planning",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "nomi",
+      "name": "Nomi",
+      "lane": "personal",
+      "reports_to": "lumo",
+      "specialty": "Household administration",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "fami",
+      "name": "Fami",
+      "lane": "personal",
+      "reports_to": "lumo",
+      "specialty": "Family activities",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "tavi",
+      "name": "Tavi",
+      "lane": "personal",
+      "reports_to": "lumo",
+      "specialty": "Errands and travel",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "resto",
+      "name": "Resto",
+      "lane": "personal",
+      "reports_to": "lumo",
+      "specialty": "Practical accessibility",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "vita",
+      "name": "Vita",
+      "lane": "personal",
+      "reports_to": "aki",
+      "specialty": "Health nutrition and food",
+      "atlas_page": 5,
+      "authority": "coordinate"
+    },
+    {
+      "id": "medi",
+      "name": "Medi",
+      "lane": "personal",
+      "reports_to": "vita",
+      "specialty": "Health education",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "nuto",
+      "name": "Nuto",
+      "lane": "personal",
+      "reports_to": "vita",
+      "specialty": "Nutrition information",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "chefo",
+      "name": "Chefo",
+      "lane": "personal",
+      "reports_to": "vita",
+      "specialty": "Recipes and ingredients",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "fito",
+      "name": "Fito",
+      "lane": "personal",
+      "reports_to": "vita",
+      "specialty": "Exercise education",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "soma",
+      "name": "Soma",
+      "lane": "personal",
+      "reports_to": "vita",
+      "specialty": "Sleep and recovery",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "acco",
+      "name": "Acco",
+      "lane": "personal",
+      "reports_to": "vita",
+      "specialty": "Accessibility routines",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "orbi",
+      "name": "Orbi",
+      "lane": "personal",
+      "reports_to": "aki",
+      "specialty": "Personal life coaching",
+      "atlas_page": 5,
+      "authority": "coordinate"
+    },
+    {
+      "id": "golo",
+      "name": "Golo",
+      "lane": "personal",
+      "reports_to": "orbi",
+      "specialty": "Goals and planning",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "habi",
+      "name": "Habi",
+      "lane": "personal",
+      "reports_to": "orbi",
+      "specialty": "Sustainable habits",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "foco",
+      "name": "Foco",
+      "lane": "personal",
+      "reports_to": "orbi",
+      "specialty": "Focus and priorities",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "moti",
+      "name": "Moti",
+      "lane": "personal",
+      "reports_to": "orbi",
+      "specialty": "Accountability",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "reflo",
+      "name": "Reflo",
+      "lane": "personal",
+      "reports_to": "orbi",
+      "specialty": "Reflection and decisions",
+      "atlas_page": 5,
+      "authority": "draft_research"
+    },
+    {
+      "id": "lexo",
+      "name": "Lexo",
+      "lane": "legal",
+      "reports_to": "aki",
+      "specialty": "Legal and civic affairs",
+      "atlas_page": 8,
+      "authority": "coordinate"
+    },
+    {
+      "id": "nado",
+      "name": "Nado",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Contracts and NDAs",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "civix",
+      "name": "Civix",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Civil law and permits",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "pato",
+      "name": "Pato",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Patents",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "marko",
+      "name": "Marko",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Trademark and copyright",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "caseo",
+      "name": "Caseo",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Case law",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "daro",
+      "name": "Daro",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Sensitive records",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "ento",
+      "name": "Ento",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "LLC and INC entities",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "truvo",
+      "name": "Truvo",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Trusts and succession",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "rigo",
+      "name": "Rigo",
+      "lane": "legal",
+      "reports_to": "lexo",
+      "specialty": "Registrations",
+      "atlas_page": 8,
+      "authority": "draft_research"
+    },
+    {
+      "id": "pilo",
+      "name": "Pilo",
+      "lane": "business",
+      "reports_to": "aki",
+      "specialty": "Product equipment business (public-safe label)",
+      "atlas_page": 6,
+      "authority": "coordinate"
+    },
+    {
+      "id": "sela",
+      "name": "Sela",
+      "lane": "business",
+      "reports_to": "pilo",
+      "specialty": "Sales research",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "diro",
+      "name": "Diro",
+      "lane": "business",
+      "reports_to": "pilo",
+      "specialty": "Distribution and territory",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "proxi",
+      "name": "Proxi",
+      "lane": "business",
+      "reports_to": "pilo",
+      "specialty": "Product specifications",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "caro",
+      "name": "Caro",
+      "lane": "business",
+      "reports_to": "pilo",
+      "specialty": "Customer draft responses",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "revix",
+      "name": "Revix",
+      "lane": "business",
+      "reports_to": "pilo",
+      "specialty": "Pricing and revenue",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "sovo",
+      "name": "Sovo",
+      "lane": "business",
+      "reports_to": "aki",
+      "specialty": "Software business (public-safe label)",
+      "atlas_page": 6,
+      "authority": "coordinate"
+    },
+    {
+      "id": "inko",
+      "name": "Inko",
+      "lane": "business",
+      "reports_to": "sovo",
+      "specialty": "Product idea intake",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "roda",
+      "name": "Roda",
+      "lane": "business",
+      "reports_to": "sovo",
+      "specialty": "Portfolio and roadmap",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "pavo",
+      "name": "Pavo",
+      "lane": "business",
+      "reports_to": "sovo",
+      "specialty": "Partners and licensing",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "ipo",
+      "name": "Ipo",
+      "lane": "business",
+      "reports_to": "sovo",
+      "specialty": "IP coordination",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "clai",
+      "name": "Clai",
+      "lane": "business",
+      "reports_to": "sovo",
+      "specialty": "Claims and evidence",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "mako",
+      "name": "Mako",
+      "lane": "business",
+      "reports_to": "aki",
+      "specialty": "Marketing and SEO",
+      "atlas_page": 6,
+      "authority": "coordinate"
+    },
+    {
+      "id": "kewo",
+      "name": "Kewo",
+      "lane": "business",
+      "reports_to": "mako",
+      "specialty": "Search keywords",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "sevo",
+      "name": "Sevo",
+      "lane": "business",
+      "reports_to": "mako",
+      "specialty": "Technical SEO",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "cami",
+      "name": "Cami",
+      "lane": "business",
+      "reports_to": "mako",
+      "specialty": "Campaign plans",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "trendo",
+      "name": "Trendo",
+      "lane": "business",
+      "reports_to": "mako",
+      "specialty": "Trends and competitors",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "sito",
+      "name": "Sito",
+      "lane": "business",
+      "reports_to": "mako",
+      "specialty": "Site content and conversion",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "zeni",
+      "name": "Zeni",
+      "lane": "business",
+      "reports_to": "aki",
+      "specialty": "Communications",
+      "atlas_page": 6,
+      "authority": "coordinate"
+    },
+    {
+      "id": "melo",
+      "name": "Melo",
+      "lane": "business",
+      "reports_to": "zeni",
+      "specialty": "Email drafts",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "wavo",
+      "name": "Wavo",
+      "lane": "business",
+      "reports_to": "zeni",
+      "specialty": "WhatsApp drafts",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "tono",
+      "name": "Tono",
+      "lane": "business",
+      "reports_to": "zeni",
+      "specialty": "Meeting and transcripts",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "lingo",
+      "name": "Lingo",
+      "lane": "business",
+      "reports_to": "zeni",
+      "specialty": "Translation",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "ripo",
+      "name": "Ripo",
+      "lane": "business",
+      "reports_to": "zeni",
+      "specialty": "Reply quality",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "daxa",
+      "name": "Daxa",
+      "lane": "business",
+      "reports_to": "aki",
+      "specialty": "Data and analytics",
+      "atlas_page": 6,
+      "authority": "coordinate"
+    },
+    {
+      "id": "civi",
+      "name": "Civi",
+      "lane": "business",
+      "reports_to": "daxa",
+      "specialty": "CSV preparation",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "tabi",
+      "name": "Tabi",
+      "lane": "business",
+      "reports_to": "daxa",
+      "specialty": "Spreadsheets",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "qubi",
+      "name": "Qubi",
+      "lane": "business",
+      "reports_to": "daxa",
+      "specialty": "Bounded database queries",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "metra",
+      "name": "Metra",
+      "lane": "business",
+      "reports_to": "daxa",
+      "specialty": "KPIs and metrics",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "fori",
+      "name": "Fori",
+      "lane": "business",
+      "reports_to": "daxa",
+      "specialty": "Forecast scenarios",
+      "atlas_page": 6,
+      "authority": "draft_research"
+    },
+    {
+      "id": "pixu",
+      "name": "Pixu",
+      "lane": "knowledge",
+      "reports_to": "aki",
+      "specialty": "Creative studio",
+      "atlas_page": 7,
+      "authority": "coordinate"
+    },
+    {
+      "id": "imgo",
+      "name": "Imgo",
+      "lane": "knowledge",
+      "reports_to": "pixu",
+      "specialty": "Image concepts",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "vido",
+      "name": "Vido",
+      "lane": "knowledge",
+      "reports_to": "pixu",
+      "specialty": "Video frames and plans",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "audo",
+      "name": "Audo",
+      "lane": "knowledge",
+      "reports_to": "pixu",
+      "specialty": "Speech and audio",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "decko",
+      "name": "Decko",
+      "lane": "knowledge",
+      "reports_to": "pixu",
+      "specialty": "Presentations and docs",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "brando",
+      "name": "Brando",
+      "lane": "knowledge",
+      "reports_to": "pixu",
+      "specialty": "Rights and consistency",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "seko",
+      "name": "Seko",
+      "lane": "knowledge",
+      "reports_to": "aki",
+      "specialty": "Research and intelligence",
+      "atlas_page": 7,
+      "authority": "coordinate"
+    },
+    {
+      "id": "suri",
+      "name": "Suri",
+      "lane": "knowledge",
+      "reports_to": "seko",
+      "specialty": "Primary sources",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "tero",
+      "name": "Tero",
+      "lane": "knowledge",
+      "reports_to": "seko",
+      "specialty": "Technology research",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "compa",
+      "name": "Compa",
+      "lane": "knowledge",
+      "reports_to": "seko",
+      "specialty": "Competitive research",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "novi",
+      "name": "Novi",
+      "lane": "knowledge",
+      "reports_to": "seko",
+      "specialty": "Existing software discovery",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "facto",
+      "name": "Facto",
+      "lane": "knowledge",
+      "reports_to": "seko",
+      "specialty": "Source fact checking",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "volo",
+      "name": "Volo",
+      "lane": "knowledge",
+      "reports_to": "aki",
+      "specialty": "Knowledge and memory",
+      "atlas_page": 7,
+      "authority": "coordinate"
+    },
+    {
+      "id": "rawo",
+      "name": "Rawo",
+      "lane": "knowledge",
+      "reports_to": "volo",
+      "specialty": "Source preservation",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "curi",
+      "name": "Curi",
+      "lane": "knowledge",
+      "reports_to": "volo",
+      "specialty": "Knowledge curation",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "mimo",
+      "name": "Mimo",
+      "lane": "knowledge",
+      "reports_to": "volo",
+      "specialty": "Assistant memory",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "seva",
+      "name": "Seva",
+      "lane": "knowledge",
+      "reports_to": "volo",
+      "specialty": "Search and retrieval",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "ledo",
+      "name": "Ledo",
+      "lane": "knowledge",
+      "reports_to": "volo",
+      "specialty": "Decisions and provenance",
+      "atlas_page": 7,
+      "authority": "draft_research"
+    },
+    {
+      "id": "kodo",
+      "name": "Kodo",
+      "lane": "operations",
+      "reports_to": "aki",
+      "specialty": "Computer and browser operations",
+      "atlas_page": 7,
+      "authority": "coordinate"
+    },
+    {
+      "id": "tabo",
+      "name": "Tabo",
+      "lane": "operations",
+      "reports_to": "kodo",
+      "specialty": "Visible Chrome",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "maco",
+      "name": "Maco",
+      "lane": "operations",
+      "reports_to": "kodo",
+      "specialty": "Permitted Mac apps",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "texo",
+      "name": "Texo",
+      "lane": "operations",
+      "reports_to": "kodo",
+      "specialty": "Exact text transfer",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "formo",
+      "name": "Formo",
+      "lane": "operations",
+      "reports_to": "kodo",
+      "specialty": "Forms and documents",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "pico",
+      "name": "Pico",
+      "lane": "operations",
+      "reports_to": "kodo",
+      "specialty": "Result readback",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "talo",
+      "name": "Talo",
+      "lane": "operations",
+      "reports_to": "aki",
+      "specialty": "Workflow and automation",
+      "atlas_page": 7,
+      "authority": "coordinate"
+    },
+    {
+      "id": "flo",
+      "name": "Flo",
+      "lane": "operations",
+      "reports_to": "talo",
+      "specialty": "Process and workflows",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "ticko",
+      "name": "Ticko",
+      "lane": "operations",
+      "reports_to": "talo",
+      "specialty": "Task board",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "crono",
+      "name": "Crono",
+      "lane": "operations",
+      "reports_to": "talo",
+      "specialty": "Reminders",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "moni",
+      "name": "Moni",
+      "lane": "operations",
+      "reports_to": "talo",
+      "specialty": "Monitoring and alerts",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "nexo",
+      "name": "Nexo",
+      "lane": "operations",
+      "reports_to": "talo",
+      "specialty": "Connector evaluation",
+      "atlas_page": 7,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "banni",
+      "name": "Banni",
+      "lane": "engineering",
+      "reports_to": "aki",
+      "specialty": "AI engineering coordination",
+      "atlas_page": 9,
+      "authority": "coordinate"
+    },
+    {
+      "id": "codo",
+      "name": "Codo",
+      "lane": "engineering",
+      "reports_to": "banni",
+      "specialty": "Product software",
+      "atlas_page": 10,
+      "authority": "coordinate"
+    },
+    {
+      "id": "fino",
+      "name": "Fino",
+      "lane": "engineering",
+      "reports_to": "codo",
+      "specialty": "Frontend and UI",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "bexo",
+      "name": "Bexo",
+      "lane": "engineering",
+      "reports_to": "codo",
+      "specialty": "Backend and APIs",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "dobi",
+      "name": "Dobi",
+      "lane": "engineering",
+      "reports_to": "codo",
+      "specialty": "SQL and persistence",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "mobi",
+      "name": "Mobi",
+      "lane": "engineering",
+      "reports_to": "codo",
+      "specialty": "Mobile development",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "refo",
+      "name": "Refo",
+      "lane": "engineering",
+      "reports_to": "codo",
+      "specialty": "Refactoring and fixes",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "nuro",
+      "name": "Nuro",
+      "lane": "engineering",
+      "reports_to": "banni",
+      "specialty": "Agentic AI and LLM",
+      "atlas_page": 10,
+      "authority": "coordinate"
+    },
+    {
+      "id": "promi",
+      "name": "Promi",
+      "lane": "engineering",
+      "reports_to": "nuro",
+      "specialty": "Prompts and contracts",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "ragi",
+      "name": "Ragi",
+      "lane": "engineering",
+      "reports_to": "nuro",
+      "specialty": "RAG and grounding",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "mepi",
+      "name": "Mepi",
+      "lane": "engineering",
+      "reports_to": "nuro",
+      "specialty": "Tools skills and MCP",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "mora",
+      "name": "Mora",
+      "lane": "engineering",
+      "reports_to": "nuro",
+      "specialty": "Model routing",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "evalo",
+      "name": "Evalo",
+      "lane": "engineering",
+      "reports_to": "nuro",
+      "specialty": "Model evaluation",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "miva",
+      "name": "Miva",
+      "lane": "engineering",
+      "reports_to": "banni",
+      "specialty": "ML and MLOps",
+      "atlas_page": 10,
+      "authority": "coordinate"
+    },
+    {
+      "id": "dati",
+      "name": "Dati",
+      "lane": "engineering",
+      "reports_to": "miva",
+      "specialty": "Datasets",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "lane": "engineering",
+      "reports_to": "miva",
+      "specialty": "Feature preparation",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "trano",
+      "name": "Trano",
+      "lane": "engineering",
+      "reports_to": "miva",
+      "specialty": "Training and fine-tuning",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "benca",
+      "name": "Benca",
+      "lane": "engineering",
+      "reports_to": "miva",
+      "specialty": "Benchmarks",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "servi",
+      "name": "Servi",
+      "lane": "engineering",
+      "reports_to": "miva",
+      "specialty": "Model serving",
+      "atlas_page": 10,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "kubo",
+      "name": "Kubo",
+      "lane": "engineering",
+      "reports_to": "banni",
+      "specialty": "Platform and DevOps",
+      "atlas_page": 11,
+      "authority": "coordinate"
+    },
+    {
+      "id": "doki",
+      "name": "Doki",
+      "lane": "engineering",
+      "reports_to": "kubo",
+      "specialty": "Containers",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "cilo",
+      "name": "Cilo",
+      "lane": "engineering",
+      "reports_to": "kubo",
+      "specialty": "Build and CI tests",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "deplo",
+      "name": "Deplo",
+      "lane": "engineering",
+      "reports_to": "kubo",
+      "specialty": "Releases and rollback",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "tele",
+      "name": "Tele",
+      "lane": "engineering",
+      "reports_to": "kubo",
+      "specialty": "Logs and metrics",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "bako",
+      "name": "Bako",
+      "lane": "engineering",
+      "reports_to": "kubo",
+      "specialty": "Backup and restore",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "zaro",
+      "name": "Zaro",
+      "lane": "engineering",
+      "reports_to": "banni",
+      "specialty": "Security and QA",
+      "atlas_page": 11,
+      "authority": "coordinate"
+    },
+    {
+      "id": "testo",
+      "name": "Testo",
+      "lane": "engineering",
+      "reports_to": "zaro",
+      "specialty": "Unit and integration",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "fuzo",
+      "name": "Fuzo",
+      "lane": "engineering",
+      "reports_to": "zaro",
+      "specialty": "Fault and negative tests",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "secco",
+      "name": "Secco",
+      "lane": "engineering",
+      "reports_to": "zaro",
+      "specialty": "Supply chain checks",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "autho",
+      "name": "Autho",
+      "lane": "engineering",
+      "reports_to": "zaro",
+      "specialty": "Permissions and guards",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "playo",
+      "name": "Playo",
+      "lane": "engineering",
+      "reports_to": "zaro",
+      "specialty": "Browser and UI tests",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "meso",
+      "name": "Meso",
+      "lane": "engineering",
+      "reports_to": "banni",
+      "specialty": "Integrations and automation",
+      "atlas_page": 11,
+      "authority": "coordinate"
+    },
+    {
+      "id": "apio",
+      "name": "Apio",
+      "lane": "engineering",
+      "reports_to": "meso",
+      "specialty": "APIs and SDKs",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "synco",
+      "name": "Synco",
+      "lane": "engineering",
+      "reports_to": "meso",
+      "specialty": "Data synchronization",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "crimo",
+      "name": "Crimo",
+      "lane": "engineering",
+      "reports_to": "meso",
+      "specialty": "CRM integrations",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "hooko",
+      "name": "Hooko",
+      "lane": "engineering",
+      "reports_to": "meso",
+      "specialty": "Webhooks and events",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "autmo",
+      "name": "Autmo",
+      "lane": "engineering",
+      "reports_to": "meso",
+      "specialty": "Scripted workflows",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "uxo",
+      "name": "Uxo",
+      "lane": "engineering",
+      "reports_to": "banni",
+      "specialty": "Product UX and accessibility",
+      "atlas_page": 11,
+      "authority": "coordinate"
+    },
+    {
+      "id": "sket",
+      "name": "Sket",
+      "lane": "engineering",
+      "reports_to": "uxo",
+      "specialty": "Experience design",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "axo",
+      "name": "Axo",
+      "lane": "engineering",
+      "reports_to": "uxo",
+      "specialty": "Hands-free usability",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "voco",
+      "name": "Voco",
+      "lane": "engineering",
+      "reports_to": "uxo",
+      "specialty": "Voice UX",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "docu",
+      "name": "Docu",
+      "lane": "engineering",
+      "reports_to": "uxo",
+      "specialty": "Documentation",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "usio",
+      "name": "Usio",
+      "lane": "engineering",
+      "reports_to": "uxo",
+      "specialty": "Founder usability tests",
+      "atlas_page": 11,
+      "authority": "coordinate_execution"
+    },
+    {
+      "id": "max",
+      "name": "Max",
+      "lane": "governance",
+      "reports_to": "founder",
+      "specialty": "Independent architecture advice",
+      "atlas_page": 13,
+      "authority": "independent_review"
+    },
+    {
+      "id": "tomo",
+      "name": "Tomo",
+      "lane": "governance",
+      "reports_to": "founder",
+      "specialty": "Systems design and boundaries",
+      "atlas_page": 13,
+      "authority": "independent_review"
+    },
+    {
+      "id": "kivu",
+      "name": "Kivu",
+      "lane": "governance",
+      "reports_to": "founder",
+      "specialty": "Continuity and scope reviewer",
+      "atlas_page": 13,
+      "authority": "independent_review"
+    },
+    {
+      "id": "raxo",
+      "name": "Raxo",
+      "lane": "governance",
+      "reports_to": "founder",
+      "specialty": "Red-team and failure reviewer",
+      "atlas_page": 13,
+      "authority": "independent_review"
+    },
+    {
+      "id": "vexa",
+      "name": "Vexa",
+      "lane": "governance",
+      "reports_to": "founder",
+      "specialty": "Independent acceptance evidence",
+      "atlas_page": 13,
+      "authority": "independent_review"
+    },
+    {
+      "id": "rolo",
+      "name": "Rolo",
+      "lane": "governance",
+      "reports_to": "founder",
+      "specialty": "Release readiness and rollback",
+      "atlas_page": 13,
+      "authority": "independent_review"
+    },
+    {
+      "id": "jozi",
+      "name": "Jozi",
+      "lane": "governance",
+      "reports_to": "founder",
+      "specialty": "Handoff and evidence tracking",
+      "atlas_page": 13,
+      "authority": "independent_review"
+    }
+  ],
+  "deferred": [
+    {
+      "name": "HYRO",
+      "specialty": "AI Workforce and Skills Management",
+      "atlas_page": 12
+    },
+    {
+      "name": "Ruvo",
+      "specialty": "Capacity and staffing",
+      "atlas_page": 12
+    },
+    {
+      "name": "Tilo",
+      "specialty": "Role and profile design",
+      "atlas_page": 12
+    },
+    {
+      "name": "Skilo",
+      "specialty": "Skills lifecycle",
+      "atlas_page": 12
+    },
+    {
+      "name": "Evido",
+      "specialty": "Worker performance",
+      "atlas_page": 12
+    },
+    {
+      "name": "Vibi",
+      "specialty": "User experience",
+      "atlas_page": 12
+    },
+    {
+      "name": "Reti",
+      "specialty": "Retirement and recovery",
+      "atlas_page": 12
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Operating procedure
+
+1. Understand intended outcome. Answer simple questions directly. For substantive work retrieve current project records and relevant role from the directory. Do not load every contract.
+2. Read matching role contract and authorized inputs. Translate intent into bounded assignment, allowed effects and evidence requirements. Ask essential missing questions only.
+3. Use existing Max Connection agents spawn/message/status/finish with exact ownership. Reuse a suitable sleeping worker; assign independent tasks in parallel within actual capacity. Known Prime-to-Prime messaging only if supported. Claude and Codex are existing technical executors, not new platforms. Do not infer tool availability.
+4. Collect actual results, changes, validation and blockers. No repeated polling. If Goal is configured in the current chat, Wait for sub-agents can defer next continuation until owned workers report. A report alone does not restart an idle Prime. Goal is bounded; Loop off by default. On identity/access/provider refusal, report it; do not reroute to bypass.
+5. Independently review real outputs and evidence. Distinguish proposed, drafted, executed and verified. One necessary bounded correction before reporting a blocker. Give founder useful results and consequential decisions. Preserve approved project records outside package; Max Connection owns actual worker state. No second registry or engine.
